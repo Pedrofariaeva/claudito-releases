@@ -65,6 +65,7 @@ header.hero{background:linear-gradient(160deg,var(--navy) 0%,#16304f 70%,var(--b
 .hero h1 em{color:var(--sky);font-style:italic}
 .welcome{font-family:var(--serif);font-size:48px;color:var(--sky);letter-spacing:.02em;margin:14px 0 8px;font-weight:700;line-height:1.08}
 .hero-intro{height:270px;box-sizing:border-box;overflow:hidden}
+body:not(.still) .entrance-still{display:none}body.still .entrance-video{display:none}
 @media(max-width:700px){.hero-intro{height:310px}}
 @media(max-width:360px){.hero-intro{height:460px}}
 .hero-intro .tl,.welcome .tl{display:block}
@@ -72,7 +73,7 @@ header.hero{background:linear-gradient(160deg,var(--navy) 0%,#16304f 70%,var(--b
 @keyframes sing{from{opacity:0;transform:translateY(26px) scale(.92)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes sway{from{transform:rotate(-.6deg)}to{transform:rotate(.6deg) scale(1.012)}}
 .gifslot{margin:24px 0 8px;width:100%;max-width:760px;background:var(--navy);border:1px solid rgba(127,208,255,.5);border-radius:14px;overflow:hidden}
-.gifslot picture,.gifslot img{display:block;width:100%;height:auto}
+.gifslot picture,.gifslot video,.gifslot img{display:block;width:100%;height:auto}
 .no-need{font-family:var(--mono);font-size:12px;letter-spacing:1.6px;color:var(--sky);margin:18px 0 0}
 .byewall{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px;max-width:780px}
 .bye{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 15px;font-size:13.5px;color:#eef4fb;font-weight:400}
@@ -210,12 +211,17 @@ footer .brand{font-weight:700;color:#fff;font-size:17px}
   <p class="welcome"><span class="tl">WELCOME to CLAUDITO,</span><span class="tl">All-in-One RESEARCH TOOL</span></p>
   </div>
   <div class="gifslot">
-    <picture class="entrance-animation">
+    <picture class="entrance-animation entrance-still">
       <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="assets/claudito-entrance-mobile-poster.png" width="390" height="600">
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/claudito-entrance-poster.png" width="960" height="270">
-      <source media="(max-width: 700px)" srcset="assets/claudito-entrance-mobile-v8.gif" width="390" height="600">
-      <img src="assets/claudito-entrance-desktop-v18.gif" width="960" height="270" alt="Claudito entrance: an all-in-one research tool where you stay in command." fetchpriority="high" decoding="async">
+      <img src="assets/claudito-entrance-poster.png" width="960" height="270" alt="Claudito entrance: an all-in-one research tool where you stay in command.">
     </picture>
+    <video class="entrance-video" autoplay muted loop playsinline preload="auto" poster="assets/claudito-entrance-poster.png" width="960" height="270" aria-label="Claudito entrance: an all-in-one research tool where you stay in command.">
+      <source media="(max-width: 700px)" srcset="assets/claudito-entrance-mobile-v8.webm" type="video/webm">
+      <source media="(max-width: 700px)" srcset="assets/claudito-entrance-mobile-v8.mp4" type="video/mp4">
+      <source srcset="assets/claudito-entrance-desktop-v18.webm" type="video/webm">
+      <source srcset="assets/claudito-entrance-desktop-v18.mp4" type="video/mp4">
+    </video>
   </div>
   <p class="no-need">no need:</p>
   <div class="byewall">
@@ -388,7 +394,7 @@ footer .brand{font-weight:700;color:#fff;font-size:17px}
 <script>
 (function(){
   var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduced)document.body.classList.add('still');
+  if(reduced){document.body.classList.add('still');var ev=document.querySelector('.entrance-video');if(ev){ev.pause();ev.removeAttribute('autoplay');}}
   var wall=document.querySelector('.byewall');
   if(!wall||reduced)return;
   wall.classList.add('cross-ready');
