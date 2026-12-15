@@ -65,7 +65,6 @@ header.hero{background:linear-gradient(160deg,var(--navy) 0%,#16304f 70%,var(--b
 .hero h1 em{color:var(--sky);font-style:italic}
 .welcome{font-family:var(--serif);font-size:48px;color:var(--sky);letter-spacing:.02em;margin:14px 0 8px;font-weight:700;line-height:1.08}
 .hero-intro{height:270px;box-sizing:border-box;overflow:hidden}
-body:not(.still) .entrance-still{display:none}body.still .entrance-video{display:none}
 @media(max-width:700px){.hero-intro{height:310px}}
 @media(max-width:360px){.hero-intro{height:460px}}
 .hero-intro .tl,.welcome .tl{display:block}
@@ -73,7 +72,7 @@ body:not(.still) .entrance-still{display:none}body.still .entrance-video{display
 @keyframes sing{from{opacity:0;transform:translateY(26px) scale(.92)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes sway{from{transform:rotate(-.6deg)}to{transform:rotate(.6deg) scale(1.012)}}
 .gifslot{margin:24px 0 8px;width:100%;max-width:760px;background:var(--navy);border:1px solid rgba(127,208,255,.5);border-radius:14px;overflow:hidden}
-.gifslot picture,.gifslot video,.gifslot img{display:block;width:100%;height:auto}
+.gifslot picture,.gifslot img{display:block;width:100%;height:auto}
 .no-need{font-family:var(--mono);font-size:12px;letter-spacing:1.6px;color:var(--sky);margin:18px 0 0}
 .byewall{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px;max-width:780px}
 .bye{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 15px;font-size:13.5px;color:#eef4fb;font-weight:400}
@@ -211,15 +210,12 @@ footer .brand{font-weight:700;color:#fff;font-size:17px}
   <p class="welcome"><span class="tl">欢迎你 CLAUDITO，</span><span class="tl">我美丽的科研助手</span></p>
   </div>
   <div class="gifslot">
-    <picture class="entrance-animation entrance-still">
+    <picture class="entrance-animation">
       <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="assets/claudito-entrance-mobile-poster.png" width="390" height="600">
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/claudito-entrance-poster.png" width="960" height="270">
-      <img src="assets/claudito-entrance-poster.png" width="960" height="270" alt="Claudito 欢迎动画：六个短场景，展示由您掌控的本地优先科研工作台。">
+      <source media="(max-width: 700px)" srcset="assets/claudito-entrance-mobile-v8.gif" width="320" height="492">
+      <img src="assets/claudito-entrance-desktop-v18.gif" width="800" height="225" alt="Claudito 欢迎动画：六个短场景，展示由您掌控的本地优先科研工作台。" fetchpriority="high" decoding="async">
     </picture>
-    <video class="entrance-video" autoplay muted loop playsinline preload="auto" poster="assets/claudito-entrance-poster.png" width="960" height="270" aria-label="Claudito 欢迎动画：六个短场景，展示由您掌控的本地优先科研工作台。">
-      <source src="assets/claudito-entrance-desktop-v18.webm" type="video/webm">
-      <source src="assets/claudito-entrance-desktop-v18.mp4" type="video/mp4">
-    </video>
   </div>
   <p class="no-need">无需：</p>
   <div class="byewall">
@@ -394,7 +390,7 @@ footer .brand{font-weight:700;color:#fff;font-size:17px}
 <script>
 (function(){
   var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var ev=document.querySelector('.entrance-video');if(reduced){document.body.classList.add('still');if(ev){ev.pause();ev.removeAttribute('autoplay');ev.removeAttribute('src');}}else if(ev){if(matchMedia('(max-width: 700px)').matches){ev.innerHTML='<source src="assets/claudito-entrance-mobile-v8.webm" type="video/webm"><source src="assets/claudito-entrance-mobile-v8.mp4" type="video/mp4">';ev.load();}var pr=ev.play();if(pr&&pr.catch)pr.catch(function(){});}
+  if(reduced)document.body.classList.add('still');
   var wall=document.querySelector('.byewall');
   if(!wall||reduced)return;
   wall.classList.add('cross-ready');
