@@ -218,10 +218,8 @@ footer .brand{font-weight:700;color:#fff;font-size:17px}
       <img src="assets/claudito-entrance-poster.png" width="960" height="270" alt="Entrada do Claudito: seis cenas breves de um espaço de investigação local-first onde você mantém o comando.">
     </picture>
     <video class="entrance-video" autoplay muted loop playsinline preload="auto" poster="assets/claudito-entrance-poster.png" width="960" height="270" aria-label="Entrada do Claudito: seis cenas breves de um espaço de investigação local-first onde você mantém o comando.">
-      <source media="(max-width: 700px)" srcset="assets/claudito-entrance-mobile-v8.webm" type="video/webm">
-      <source media="(max-width: 700px)" srcset="assets/claudito-entrance-mobile-v8.mp4" type="video/mp4">
-      <source srcset="assets/claudito-entrance-desktop-v18.webm" type="video/webm">
-      <source srcset="assets/claudito-entrance-desktop-v18.mp4" type="video/mp4">
+      <source src="assets/claudito-entrance-desktop-v18.webm" type="video/webm">
+      <source src="assets/claudito-entrance-desktop-v18.mp4" type="video/mp4">
     </video>
   </div>
   <p class="no-need">sem necessidade:</p>
@@ -397,7 +395,7 @@ footer .brand{font-weight:700;color:#fff;font-size:17px}
 <script>
 (function(){
   var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduced){document.body.classList.add('still');var ev=document.querySelector('.entrance-video');if(ev){ev.pause();ev.removeAttribute('autoplay');}}
+  var ev=document.querySelector('.entrance-video');if(reduced){document.body.classList.add('still');if(ev){ev.pause();ev.removeAttribute('autoplay');ev.removeAttribute('src');}}else if(ev){if(matchMedia('(max-width: 700px)').matches){ev.innerHTML='<source src="assets/claudito-entrance-mobile-v8.webm" type="video/webm"><source src="assets/claudito-entrance-mobile-v8.mp4" type="video/mp4">';ev.load();}var pr=ev.play();if(pr&&pr.catch)pr.catch(function(){});}
   var wall=document.querySelector('.byewall');
   if(!wall||reduced)return;
   wall.classList.add('cross-ready');
