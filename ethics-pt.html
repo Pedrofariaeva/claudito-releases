@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Manifesto do Claudito — oito compromissos, cumpridos em código</title>
+<meta name="description" content="A carta ética do Claudito: o manuscrito nunca sai da sua máquina, sem classificações patrocinadas, cada número indica a sua fonte, proteção de aviso gratuita, IA cita evidência verificável, sem rastreio, limites honestos, chaves pessoais e intransferíveis — mais como o claudito funciona por dentro, e os Termos de Serviço completos.">
+<link rel="canonical" href="https://claudito.org/ethics-pt.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1c2e'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='bold' fill='%237fd0ff' text-anchor='middle'%3Eclt%3C/text%3E%3C/svg%3E">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--navy:#0f1c2e;--sky:#7fd0ff;--mono:'IBM Plex Mono',ui-monospace,monospace;--serif:Charter,'Bitstream Charter',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:13px 24px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.3px}
+.logo b{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+section{padding:48px 0}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:30px;margin:0 0 10px;font-weight:600;line-height:1.2}
+.lede{color:var(--muted);max-width:760px;line-height:1.55;margin:0 0 20px}
+.tree{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.tnode{padding:16px 20px}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+@media(max-width:700px){.kids{grid-template-columns:1fr}}
+.kid{border-left:3px solid var(--blue-soft);padding:6px 12px}
+.kid b{font-size:13.5px}
+.kid span{display:block;color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.5}
+.kid .proof{display:block;color:var(--blue);font-size:12px;margin-top:3px}
+.legal{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;font-size:12.8px;line-height:1.6;color:var(--ink)}
+.legal h4{margin:0 0 8px;font-size:14px;color:var(--navy)}
+.legal ol{margin:6px 0;padding-left:20px}
+.legal li{margin-bottom:7px}
+footer{background:var(--navy);color:#93a1b5;padding:32px 0 44px;font-size:13.5px}
+footer a{color:#cfe3ff;text-decoration:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index-pt.html">claudi<b>to</b></a>
+  <a href="index-pt.html#tree">Funcionalidades</a>
+  <a href="vs-pt.html">vs o mercado</a>
+  <a href="ethics-pt.html"><b>Manifesto</b></a>
+  <a href="index-pt.html#install">Instalar</a>
+  <a href="wiki-pt.html"><b>Ajuda</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">PT</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">Versões</a>
+</div></nav>
+
+<section><div class="wrap">
+  <p class="kick">O Manifesto do Claudito</p>
+  <h2>Divulgação total: o que prometemos é o que recebe — a ferramenta mais ética e poderosa de investigação do mundo.</h2>
+  <p class="lede">Um serviço web pode mudar a sua política de privacidade da noite para o dia. O Claudito mantém as suas promessas em código que pode inspecionar na sua própria máquina — e publica a maquinaria, incluindo a jurídica.</p>
+
+  <p class="kick">Parte 1 — Os oito compromissos</p>
+  <div class="tree">
+    <div class="tnode"><div class="kids">
+      <div class="kid"><b>1 · O manuscrito nunca sai da sua máquina</b><span>Modelos locais, bases de dados locais. Sem carregamentos silenciosos, nunca. Corra-o num avião — tudo funciona.</span><span class="proof">Prova: desligue a rede — escrever, citar, gerar e o seletor de periódicos continuam todos a funcionar.</span></div>
+      <div class="kid"><b>2 · Independência</b><span>O Claudito não vende nada e não recebe nada. As recomendações nunca são patrocinadas, nunca enviesadas a favor de editoras.</span><span class="proof">Prova: a tabela de comparação nomeia cada fonte e edição; nenhum fornecedor paga por colocação — não existe canal de publicidade onde pagar.</span></div>
+      <div class="kid"><b>3 · Cada número indica a sua fonte</b><span>JCR 2025 · CAS 2025-03 · SCImago 2025 · data de verificação DOAJ. Nenhum "Q1" nu em lado nenhum.</span><span class="proof">Prova: cada quartil, taxa e sinal de aviso no seletor traz a sua fonte e a data da edição ao lado.</span></div>
+      <div class="kid"><b>4 · A proteção de aviso é grátis e está ativa</b><span>Listas de periódicos predadores, a lista de aviso de periódicos da Academia Chinesa das Ciências, Clarivate On-Hold — verificados antes de se comprometer, a custo zero.</span><span class="proof">Prova: a verificação de avisos corre dentro da ferramenta gratuita, antes de escolher um periódico — não existe nível pago.</span></div>
+      <div class="kid"><b>5 · Honestidade da IA</b><span>Sem citações sem evidência local verificável. As propostas da IA explicam-se a si próprias. A IA nunca escreve o artigo por si.</span><span class="proof">Prova: cada proposta do Citar mostra a frase literal em que se apoia; uma afirmação sem referência é assinalada no lugar.</span></div>
+      <div class="kid"><b>6 · Os seus dados são seus</b><span>Sem analítica, sem rastreio, sem treino com o seu texto. Este site não tem contador nem cookies.</span><span class="proof">Prova: veja o código-fonte desta página — sem scripts de analítica, sem banner de cookies, nada a que dar consentimento.</span></div>
+      <div class="kid"><b>7 · Limites honestos</b><span>Onde um editor humano pago é genuinamente melhor — o polimento final nativo — o claudito diz-o. A nossa própria tabela de comparação admite-o.</span><span class="proof">Prova: a tabela /vs marca as linhas que os humanos vencem — polimento final e figuras desenhadas — na nossa própria coluna.</span></div>
+      <div class="kid"><b>8 · As credenciais são pessoais</b><span>As chaves API vivem na sua máquina, nunca são transmitidas, partilhadas, reunidas ou reencaminhadas. Cada utilizador trabalha com as suas próprias chaves.</span><span class="proof">Prova: os convites de equipa não transportam chaves; as chaves de cada membro ficam na sua própria pasta de configuração, na sua própria máquina.</span></div>
+    </div></div>
+  </div>
+
+  <p class="kick" style="margin-top:28px">Parte 2 — Como funciona por dentro</p>
+  <div class="tree">
+    <div class="tnode"><div class="kids">
+      <div class="kid"><b>Um executável</b><span>O <code>clt</code> inicia uma sessão na sua pasta de investigação. Sem daemon, sem serviço em segundo plano.</span></div>
+      <div class="kid"><b>Os seus ficheiros continuam seus</b><span>Os projetos são pastas normais — qualquer programa os pode ler; nada os prende.</span></div>
+      <div class="kid"><b>Bases de dados locais</b><span>A base de dados de qualidade de periódicos (SCImago / JCR / CAS / DOAJ) é um ficheiro SQLite na sua pasta de configuração, construído a partir de ficheiros que descarrega.</span></div>
+      <div class="kid"><b>As suas chaves, os seus remotos</b><span>A sincronização de equipa corre através de repositórios remotos git e pontos de acesso a bases de dados que lhe pertencem e que tem chaveados. A sede do Claudito não guarda cópias do seu trabalho nem das suas credenciais.</span></div>
+      <div class="kid"><b>Unidirecional por desenho</b><span>A IA na nuvem é opcional, prompt a prompt, com a sua própria chave. O prompt sai; a sua biblioteca nunca sai. Os modelos locais são o padrão.</span></div>
+      <div class="kid"><b>Nada telefona para casa</b><span>Sem telemetria, sem canal de relatórios de falhas, sem faróis além da verificação pública de versões, que pode desativar.</span></div>
+    </div></div>
+  </div>
+
+  <p class="kick" style="margin-top:28px">Parte 3 — Termos de Serviço</p>
+  <p class="lede">O documento jurídico completo. Os oito compromissos acima são o espírito; este é a letra — escrito para ser lido por advogados, e para estar presente quando importa.</p>
+  <div class="legal">
+    <h4>CLAUDITO — TERMOS DE SERVIÇO</h4>
+    <p><b>Data de entrada em vigor:</b> 2026-12-08 · <b>Aplica-se a:</b> o software claudito, este site e os serviços de registo e atualização (em conjunto, os "Serviços").</p>
+    <ol>
+      <li><b>ACEITAÇÃO.</b> AO DESCARREGAR, INSTALAR OU DE OUTRO MODO ACEDER AOS SERVIÇOS, O UTILIZADOR ("Utilizador", "o senhor" ou "a senhora") CELEBRA UM ACORDO JURIDICAMENTE VINCULATIVO COM O PROJETO CLAUDITO ("Claudito", "nós", "nosso"). SE NÃO CONCORDAR COM ESTES TERMOS, NÃO INSTALE NEM UTILIZE OS SERVIÇOS. A UTILIZAÇÃO CONTINUADA APÓS A PUBLICAÇÃO DE TERMOS REVISTOS CONSTITUI ACEITAÇÃO.</li>
+      <li><b>CONCESSÃO DE LICENÇA; RESTRIÇÕES.</b> Sujeito a estes Termos, o Claudito concede-lhe uma licença limitada, não exclusiva, intransferível, não sublicenciável e revogável para instalar e utilizar o software, apenas em forma de código objeto, em dispositivos que possua ou controle, exclusivamente para fins de investigação, educação e atividade académica pessoal. Não pode (i) copiar (exceto para backup), modificar, distribuir, vender, arrendar ou sublicenciar o software; (ii) efetuar engenharia inversa ou descompilar o software, salvo quando proibido por lei; (iii) remover avisos de propriedade; (iv) utilizar os Serviços para fornecer alojamento ou acesso de bureau de serviços a terceiros; ou (v) alugar, revender ou monetizar o acesso aos Serviços.</li>
+      <li><b>PROPRIEDADE INTELECTUAL.</b> Os Serviços são propriedade exclusiva do projeto Claudito, protegida por direitos de autor, segredo comercial e outras leis. "Grátis" refere-se ao preço e não confere propriedade. O conteúdo gerado pelos Serviços a partir das suas entradas — documentos, bibliografias, dados de referência — é e continua de sua propriedade exclusiva.</li>
+      <li><b>UTILIZAÇÃO ACEITÁVEL; CONDUTA PROIBIDA.</b> Utilizará os Serviços apenas para a sua finalidade prevista: ajudar investigadores a descobrir, organizar, escrever, citar e publicar trabalho académico com integridade. Não utilizará os Serviços (i) para fabricar, falsificar ou atribuir falsamente dados, evidências, citações ou autoria; (ii) para plagiar ou branquear material plagiado, ou para evadir deteção de similaridade; (iii) para gerar relatórios de revisão por pares enganosos, comentários de avaliadores ou decisões editoriais, ou para se fazer passar por qualquer pessoa; (iv) para contornar, ou ajudar outros a contornar, as políticas de uma revista, instituição ou financiador sobre o uso de inteligência artificial; (v) para sondar, perturbar ou abusar da infraestrutura partilhada de equipa, dos registos ou dos canais de atualização; (vi) para processar conteúdo ilegal; ou (vii) para desenvolver, treinar ou testar comparativamente um produto concorrente utilizando os resultados dos Serviços.</li>
+      <li><b>EXECUÇÃO; SUSPENSÃO; CESSAÇÃO.</b> Podemos, a nosso exclusivo critério e sem aviso prévio quando razoavelmente acreditarmos que está a ocorrer dano grave ou abuso, suspender, restringir ou revogar permanentemente o seu acesso a qualquer componente alojado ou partilhado dos Serviços — incluindo sincronização de equipa, registos, catálogos e canais de atualização — temporária ou permanentemente, e indicaremos o motivo mediante pedido. A suspensão aplica-se exclusivamente à camada partilhada e alojada; as cópias do software licitamente instaladas nos seus próprios dispositivos permanecem sujeitas apenas à licença acima, e negamos qualquer capacidade ou intenção de alcançar, modificar ou apagar as suas instalações locais ou os seus dados.</li>
+      <li><b>EXCLUSÃO DE GARANTIAS.</b> OS SERVIÇOS SÃO FORNECIDOS "NO ESTADO EM QUE SE ENCONTRAM" E "CONFORME A DISPONIBILIDADE", COM TODOS OS DEFEITOS E SEM QUALQUER TIPO DE GARANTIA. NA MÁXIMA EXTENSÃO PERMITIDA POR LEI, O CLAUDITO EXCLUI TODAS AS GARANTIAS, EXPRESSAS, IMPLÍCITAS OU LEGAIS. OS DADOS BIBLIOMÉTRICOS APRESENTADOS PELOS SERVIÇOS (QUARTIS, FATORES DE IMPACTO, TAXAS, ESTADO DE LISTAS DE AVISO) SÃO REPRODUZIDOS DE FONTES TERCEIRAS IDENTIFICADAS NOS SERVIÇOS JUNTAMENTE COM AS RESPETIVAS DATAS DE EDIÇÃO, PODEM CONTER ERROS OU TORNAR-SE DESATUALIZADOS, E SÃO FORNECIDOS APENAS PARA ORIENTAÇÃO; DEVE VERIFICAR TODOS OS REFERIDOS DADOS JUNTO DAS FONTES OFICIAIS E DAS POLÍTICAS DA PRÓPRIA REVISTA ANTES DE NELES CONFIAR.</li>
+      <li><b>LIMITAÇÃO DE RESPONSABILIDADE.</b> NA MÁXIMA EXTENSÃO PERMITIDA POR LEI, EM NENHUMA CIRCUNSTÂNCIA O CLAUDITO SERÁ RESPONSÁVEL POR QUAISQUER DANOS INDIRETOS, INCIDENTAIS, ESPECIAIS, CONSEQUENCIAIS OU PUNITIVOS — INCLUINDO PERDA DE LUCROS, DADOS, MANUSCRITOS, FUNDO DE COMÉRCIO OU OPORTUNIDADES DE PUBLICAÇÃO — DECORRENTES DE OU RELACIONADOS COM A SUA UTILIZAÇÃO DOS SERVIÇOS. A RESPONSABILIDADE AGREGADA NÃO EXCEDERÁ CEM EUROS (€100). AS DECISÕES DE PUBLICAÇÃO ACADÉMICA, AS SUBMISSÕES E O CONTEÚDO DOS SEUS MANUSCRITOS SÃO EXCLUSIVAMENTE SEUS.</li>
+      <li><b>OS SEUS DADOS; BACKUPS.</b> Os Serviços são concebidos para que os seus dados de investigação permaneçam em dispositivos sob o seu controlo. Como não guardamos cópias do seu trabalho, não podemos restaurá-lo por si; a manutenção de backups é da sua exclusiva responsabilidade. Os arquivos locais recuperáveis e as ramificações de backup são uma conveniência e não substituem o seu próprio regime de backups.</li>
+      <li><b>INDEMNIZAÇÃO.</b> Concorda em indemnizar, defender e isentar o projeto Claudito e os seus contribuidores de quaisquer reclamações, danos, perdas e despesas (incluindo honorários advocatícios razoáveis) decorrentes da sua utilização dos Serviços em violação destes Termos ou da lei aplicável, ou dos seus resultados de investigação.</li>
+      <li><b>EXPORTAÇÃO; SANÇÕES.</b> Declara que não se encontra localizado em nenhum país sujeito a sanções comerciais aplicáveis, nem é nacional desse país, e que não utilizará os Serviços em violação de quaisquer leis de controlo de exportações.</li>
+      <li><b>ALTERAÇÕES.</b> Podemos modificar, suspender ou descontinuar qualquer parte dos Serviços a qualquer momento. As alterações materiais a estes Termos serão anunciadas nas notas de versão e neste site pelo menos catorze (14) dias antes de entrarem em vigor, exceto quando uma alteração imediata for exigida por lei ou por necessidade de segurança.</li>
+      <li><b>LEI APLICÁVEL; JURISDIÇÃO.</b> Estes Termos regem-se pelas leis de Portugal, excluindo as suas regras de conflito de leis. Qualquer litígio será submetido à jurisdição exclusiva dos tribunais de Évora, Portugal, salvo disposição em contrário do direito obrigatório do consumidor.</li>
+      <li><b>CONTACTO.</b> Questões relativas a estes Termos: <b>legal@claudito.org</b>.</li>
+    </ol>
+    <p style="margin-top:6px;color:#8a93a0;font-size:10px">Rascunho pendente de revisão final por advogado antes da publicação em produção; os oito compromissos acima são o espírito vinculativo destes termos.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">claudito — o manifesto acompanha o produto: escreva <b>ethics</b> em qualquer projeto. · <a href="index-pt.html">início</a> · <a href="vs-pt.html">vs o mercado</a></div></footer>
+
+</body>
+</html>

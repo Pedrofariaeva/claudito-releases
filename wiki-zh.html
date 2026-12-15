@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudito 帮助 Wiki——安装、第一个项目、文档、故障排除</title>
+<meta name="description" content="Claudito 帮助 Wiki：在 Windows、macOS 和 Linux 上安装、你的第一个项目、论文采集、生成 LaTeX/Word/PDF、Writer、隐私与故障排除。">
+<link rel="canonical" href="https://claudito.org/wiki-zh.html">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--mono:'IBM Plex Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+nav{border-bottom:1px solid var(--line);background:var(--card)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:14px 24px;max-width:960px}
+.logo{font-weight:700;font-size:20px;color:var(--blue);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:6px;font-weight:600;font-size:14px;text-decoration:none}
+header{padding:48px 0 24px}
+h1{font-size:34px;letter-spacing:-0.3px}
+.lede{color:var(--muted);margin-top:8px}
+h2{font-size:22px;margin:36px 0 12px;padding-top:24px;border-top:1px solid var(--line)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:0}
+summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:15px;list-style:none}
+summary::before{content:"+";color:var(--blue);font-weight:700;margin-right:10px}
+details[open] summary::before{content:"–"}
+details .a{padding:0 18px 16px 40px;color:var(--muted);font-size:14.5px}
+code{font-family:var(--mono);background:var(--blue-soft);padding:1px 6px;border-radius:4px;font-size:13.5px}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;margin-top:48px}
+footer a{color:var(--blue);text-decoration:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index-zh.html">claudito</a>
+  <a href="index-zh.html#install">安装</a>
+  <a href="index-zh.html#tutorial">最初 10 分钟</a>
+  <a href="vs-zh.html">对比市场</a>
+  <a href="ethics-zh.html">宣言</a>
+  <a href="wiki-zh.html"><b>帮助</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">中文</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">发布版本</a>
+</div></nav>
+
+<header><div class="wrap">
+  <h1>帮助 Wiki</h1>
+  <p class="lede">每个问题，各有一个答案。如果没有你的问题，<a href="https://github.com/Pedrofariaeva/claudito-site/issues" style="color:var(--blue)">提交一个 issue</a>，我们会补上。</p>
+</div></header>
+
+<main><div class="wrap">
+
+<h2>入门</h2>
+
+<details><summary>什么是 claudito？</summary><div class="a">一款免费的<b>本地优先命令行工具</b>，用于学术研究——不是 AI 智能体，也不是云服务。它驻留在你的项目文件夹中：从出版商数据库采集论文、整理你的 BibTeX 参考文献、生成你的文档（LaTeX、Word、PDF）。它不是网页应用——本网站只是路标；工具在你的终端里运行。</div></details>
+
+<details><summary>安装前我需要准备什么？</summary><div class="a">Windows 10/11、macOS 或 Linux，外加五分钟。一行安装命令会自行检查其余所有事项，并在缺少任何组件时告诉你。</div></details>
+
+<details><summary>如何安装？</summary><div class="a">使用首页<a href="index-zh.html#install" style="color:var(--blue)">安装部分</a>中对应你平台的那一行命令。安装程序优先尝试 GitHub，失败时自动回退到 GitLab 镜像，因此网络受限也不是死路。</div></details>
+
+<details><summary>如何启动会话？</summary><div class="a">在你的研究文件夹中打开终端，输入 <code>clt</code>。claudito 所做的一切都发生在该文件夹中——它绝不会跑到你磁盘的其他地方。</div></details>
+
+<details><summary>如何创建我的第一个项目？</summary><div class="a">在会话中输入 <code>new project</code>。Claudito 会创建目录结构——<code>Project plan/</code>、<code>Documents/</code>、<code>references/</code>、<code>latex/</code>——引导式教程会带你完成最初几步，并检查每一步是否真正完成。</div></details>
+
+<h2>日常使用</h2>
+
+<details><summary>我到底在哪里写作？</summary><div class="a">在 <code>Project plan/Project.txt</code> 中——一个纯文本主文件。支持 Markdown 风格的标题，需要时可用少量 LaTeX 片段；以 <code>//</code> 开头的行是绝不会出现在输出中的私人备注。除非你自己选择，否则你永远不需要写 LaTeX。</div></details>
+
+<details><summary>如何获得我的 PDF、Word 和 LaTeX 文件？</summary><div class="a">输入 <code>build</code>。Claudito 会把主文件编译为 <code>latex/build/main.pdf</code>、一个 Word 文件和 LaTeX 源码——三者出自同一份文本，始终保持同步。</div></details>
+
+<details><summary>Writer 是什么？</summary><div class="a">输入 <code>writer</code>，一个本地写作窗口会在你的浏览器中打开（仍然离线，仍然在你的机器上）。你写纯文本，从列表中选择期刊或会议模板，claudito 负责排版格式——你永远不需要碰期刊的样式规则。</div></details>
+
+<details><summary>它能做幻灯片吗？</summary><div class="a">可以——输入 <code>presentation</code>，claudito 会从同一份主文档生成 PDF 幻灯片。同样的内容，另一种格式，无需 PowerPoint。</div></details>
+
+<details><summary>论文采集（harvest）如何工作？</summary><div class="a">输入 <code>harvest</code> 并给出主题，claudito 会检索各出版商数据库（Scopus、ScienceDirect、Springer、IEEE、ACM、Wiley……），把论文下载到 <code>references/</code> 并按主题整理，为每篇生成一条干净的 BibTeX 条目。精选短名单与采集到的文献池分开存放。</div></details>
+
+<details><summary>如何更新 claudito？</summary><div class="a">Claudito 会检查新版本并可以自我更新。你也可以随时重新运行最新的安装命令——更新绝不会动你的项目。</div></details>
+
+<h2>选刊器</h2>
+
+<details><summary>如何为我的论文选择期刊？</summary><div class="a">在 Writer 中点击 <code>Choose your publisher</code>。选刊器会读取您的论文，给出最匹配的 20 本期刊，每本旁边都附有证据：JCR 分区、中科院分区（CAS）、影响因子、<b>您</b>引用它的次数，以及费用情况。最多可排序 5 本；构建——模板、版式、引用格式——自动跟随第 1 位。</div></details>
+
+<details><summary>CAS 和 JCR 两列是什么？</summary><div class="a">并排显示的两套唯一可靠的收录分区体系：<b>CAS</b> 是中科院分区（2025 年 3 月版——最后发布的版本），<b>JCR</b> 是 Clarivate 的 Journal Citation Reports 分区（2025）。每个数值都注明来源与版本——绝不是一个孤零零的"Q1"。</div></details>
+
+<details><summary>"您的引用"这一列是什么？</summary><div class="a">是本论文中<b>您</b>引用每本期刊的次数，由您自己的 <code>[CITE:]</code> 标签统计——不是该刊的全球被引次数。您已经在引用的期刊，通常也适合您的下一篇论文。</div></details>
+
+<details><summary>有期刊拒了我的稿子——可以不再看到它吗？</summary><div class="a">可以。点击该行末尾的 <code>✕</code>：它会移入"本文已拒期刊"条带并标注日期，仅对<b>本篇</b>论文隐藏建议。您的其他项目仍能看到它，且可随时恢复。</div></details>
+
+<details><summary>acceptance-rates.csv 是什么？</summary><div class="a">一个保存社区报告的录用率的小文件。当它存在时，选刊器会显示"录用率 %"列；您自己的投稿结果会随时间回流补充它。</div></details>
+
+<details><summary>如何切换语言？</summary><div class="a">使用 <b>EN · 中文 · PT</b> 切换按钮——一次一种语言，绝不混用。期刊名称保留英文：它们是专有名词。</div></details>
+
+<h2>隐私与安全</h2>
+
+<details><summary>claudito 是 AI 智能体吗？</summary><div class="a">不是。它是一个运行你所请求功能的命令行工具。某些功能会向模型提问（这篇摘要是否符合你的检索条件？）。模型不能执行功能、调用 API 或接触你的全文 PDF——每个操作都由 claudito 自己的代码执行。它也绝不会替你写论文。</div></details>
+
+<details><summary>有什么会离开我的计算机吗？</summary><div class="a">只有两样，且都由你选择：（1）文献检索请求，发送给你要求检索的出版商数据库；（2）如果你本人接入了云端模型密钥（Kimi、Claude），标题和摘要会作为筛选问题发送给该服务商——绝不发送全文，并适用该服务商对你账户的条款。使用默认的本地模型（Ollama）时，没有任何东西离开机器。你的文本、参考文献、PDF 和构建产物留在你的机器或你自己的私有 GitLab/Gitee 中。无账户、无遥测、无云端。</div></details>
+
+<details><summary>团队成员之间共享 API 密钥吗？</summary><div class="a">绝不。每位团队成员使用自己的个人密钥（出版商 API、模型）。密钥绝不共享，工具也绝不转发。团队同步通过每位用户自己的私有 GitLab/Gitee 账户进行——claudito 没有服务器，也不收集任何数据。更新只沿一个方向流动：从发布页面到你。</div></details>
+
+<details><summary>编辑中途出了问题怎么办？</summary><div class="a">Claudito 在每次修改前都会归档 <code>Project.txt</code>——<code>Project plan/archive/</code> 文件夹保存着完整的快照历史。你随时可以回退；任何内容都不会在没有副本的情况下被覆盖。</div></details>
+
+<details><summary>我可以把项目文件夹放在 git 或 Dropbox 下吗？</summary><div class="a">可以——claudito 项目就是一个普通文件夹。可以做版本管理、压缩、同步、用 U 盘随身携带。如果你希望一切留在工具内部，claudito 也有自己的团队同步。</div></details>
+
+<h2>面向实验室与机构</h2>
+
+<details><summary>我们实验室可以在内部计算机上部署 claudito 吗？</summary><div class="a">可以。Claudito 可以部署在实验室内部的多台机器上，并对输出到个人计算机的内容进行管控——通过命令行，或通过为你的环境专门构建的界面。这类部署是与开发者共同完成的，而非自助安装：<a href="mailto:997111@hainanu.edu.cn" style="color:var(--blue)">请联系我们</a>，说明你的实验室和需求。</div></details>
+
+<h2>故障排除</h2>
+
+<details><summary>出现了异常行为——先看哪里？</summary><div class="a">看项目内的 <code>clauditoArchive/logs/</code>。每次会话都记录在那里，包括 claudito 做了什么以及为什么。大多数谜团都能在这些文件里找到答案。</div></details>
+
+<details><summary>如何报告问题或请求功能？</summary><div class="a">在 <a href="https://github.com/Pedrofariaeva/claudito-site/issues" style="color:var(--blue)">claudito-site 仓库</a>上提交一个 issue。描述你输入了什么、期望什么、实际发生了什么——附上 <code>clauditoArchive/logs/</code> 中的相关行会极有帮助。</div></details>
+
+</div></main>
+
+<footer><div class="wrap">
+  <p><b>claudito</b> —— 学术研究“完美助手”工具 · 100% 免费 · 专有许可</p>
+  <p><a href="index-zh.html">首页</a> · <a href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">最新版本</a> · 由 Pedro Faria（海南大学）开发</p>
+</div></footer>
+
+</body>
+</html>

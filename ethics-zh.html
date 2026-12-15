@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudito 宣言——八条承诺，以代码履行</title>
+<meta name="description" content="Claudito 伦理章程：手稿绝不离开您的电脑、无付费排名、每个数字注明来源、免费预警保护、AI 引用可核实的证据、无跟踪、诚实说明局限、密钥归个人所有且不可转让——以及 claudito 的内部工作原理和完整服务条款。">
+<link rel="canonical" href="https://claudito.org/ethics-zh.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1c2e'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='bold' fill='%237fd0ff' text-anchor='middle'%3Eclt%3C/text%3E%3C/svg%3E">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--navy:#0f1c2e;--sky:#7fd0ff;--mono:'IBM Plex Mono',ui-monospace,monospace;--serif:Charter,'Bitstream Charter',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:13px 24px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.3px}
+.logo b{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+section{padding:48px 0}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:30px;margin:0 0 10px;font-weight:600;line-height:1.2}
+.lede{color:var(--muted);max-width:760px;line-height:1.55;margin:0 0 20px}
+.tree{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.tnode{padding:16px 20px}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+@media(max-width:700px){.kids{grid-template-columns:1fr}}
+.kid{border-left:3px solid var(--blue-soft);padding:6px 12px}
+.kid b{font-size:13.5px}
+.kid span{display:block;color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.5}
+.kid .proof{display:block;color:var(--blue);font-size:12px;margin-top:3px}
+.legal{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;font-size:12.8px;line-height:1.6;color:var(--ink)}
+.legal h4{margin:0 0 8px;font-size:14px;color:var(--navy)}
+.legal ol{margin:6px 0;padding-left:20px}
+.legal li{margin-bottom:7px}
+footer{background:var(--navy);color:#93a1b5;padding:32px 0 44px;font-size:13.5px}
+footer a{color:#cfe3ff;text-decoration:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index-zh.html">claudi<b>to</b></a>
+  <a href="index-zh.html#tree">功能</a>
+  <a href="vs-zh.html">对比市场</a>
+  <a href="ethics-zh.html"><b>宣言</b></a>
+  <a href="index-zh.html#install">安装</a>
+  <a href="wiki-zh.html"><b>帮助</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">中文</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">版本发布</a>
+</div></nav>
+
+<section><div class="wrap">
+  <p class="kick">Claudito 宣言</p>
+  <h2>完全公开：我们承诺什么，您就得到什么——世界上最具道德且最强大的科研工具。</h2>
+  <p class="lede">网络服务可以在一夜之间更改隐私政策。Claudito 把承诺写进您可以在自己电脑上检查的代码里——并公开其运作机制，包括法律机制。</p>
+
+  <p class="kick">第一部分——八条承诺</p>
+  <div class="tree">
+    <div class="tnode"><div class="kids">
+      <div class="kid"><b>1 · 手稿绝不离开您的电脑</b><span>本地模型，本地数据库。绝不上传，绝不暗中进行。在飞机上运行——一切照常工作。</span><span class="proof">证据：断开网络——写作、引用、构建和选刊器全部照常工作。</span></div>
+      <div class="kid"><b>2 · 独立性</b><span>Claudito 不出售任何东西，也不收取任何好处。推荐绝不接受赞助，绝不偏向任何出版商。</span><span class="proof">证据：对照表注明每一个来源与版本；没有厂商付费换位置——根本不存在可以付费投放的广告渠道。</span></div>
+      <div class="kid"><b>3 · 每个数字注明来源</b><span>JCR 2025 · 中科院分区 2025-03 · SCImago 2025 · DOAJ 核实日期。任何地方都不会出现孤零零的“Q1”。</span><span class="proof">证据：选刊器中的每个分区、费用和预警标记旁边都附有来源与版本日期。</span></div>
+      <div class="kid"><b>4 · 预警保护免费且默认开启</b><span>掠夺性期刊名单、中国科学院期刊预警名单、Clarivate On-Hold——在您决定投稿前检查，零成本。</span><span class="proof">证据：预警检查在免费工具内运行，在您选定期刊之前——不存在付费层级。</span></div>
+      <div class="kid"><b>5 · AI 诚实</b><span>没有可核实的本地证据，就不给引用。AI 的推荐会解释理由。AI 绝不替您写论文。</span><span class="proof">证据：每条引用推荐都展示它所依据的原文句子；没有引用的论断会就地标记。</span></div>
+      <div class="kid"><b>6 · 您的数据归您所有</b><span>无分析统计、无跟踪、绝不用您的文本训练。本网站没有计数器，也没有 cookie。</span><span class="proof">证据：查看本页源代码——没有分析脚本，没有 cookie 横幅，没有任何需要您同意的东西。</span></div>
+      <div class="kid"><b>7 · 诚实的局限</b><span>在付费人工编辑确实更强的地方——母语终稿润色——claudito 会如实说明。我们自己的对照表也承认这一点。</span><span class="proof">证据：/vs 对照表在我们自己的一列里标出了人类胜出的行——终稿润色与绘制图表。</span></div>
+      <div class="kid"><b>8 · 凭据归个人所有</b><span>API 密钥存放在您的电脑上，绝不传输、共享、集中汇集或代理转发。每位用户都用自己的密钥运行。</span><span class="proof">证据：团队邀请不携带任何密钥；每位成员的密钥都保存在自己电脑上的配置文件夹中。</span></div>
+    </div></div>
+  </div>
+
+  <p class="kick" style="margin-top:28px">第二部分——内部工作原理</p>
+  <div class="tree">
+    <div class="tnode"><div class="kids">
+      <div class="kid"><b>一个可执行程序</b><span><code>clt</code> 在您的研究文件夹中开启会话。没有守护进程，没有后台服务。</span></div>
+      <div class="kid"><b>您的文件始终归您所有</b><span>项目就是普通文件夹——任何软件都能读取；没有任何东西把您锁在里面。</span></div>
+      <div class="kid"><b>本地数据库</b><span>期刊质量数据库（SCImago / JCR / CAS / DOAJ）是您配置文件夹中的一个 SQLite 文件，由您下载的文件构建。</span></div>
+      <div class="kid"><b>您的密钥，您的远程仓库</b><span>团队同步通过您自己拥有并持有密钥的 git 远程仓库和数据库端点进行。Claudito 总部不持有您的工作或凭据的任何副本。</span></div>
+      <div class="kid"><b>单向设计</b><span>云端 AI 完全由您选择，逐条提示发送，并使用您自己的密钥。只有提示词离开；您的文献库绝不离开。默认使用本地模型。</span></div>
+      <div class="kid"><b>绝不回传家中</b><span>没有遥测，没有崩溃上报管道，除了您可以关闭的公开版本检查之外，没有任何信标。</span></div>
+    </div></div>
+  </div>
+
+  <p class="kick" style="margin-top:28px">第三部分——服务条款</p>
+  <p class="lede">完整的法律文件。上面的八条承诺是精神；这里是条文——写给律师阅读，也为了在关键时刻有据可依。</p>
+  <div class="legal">
+    <h4>CLAUDITO——服务条款</h4>
+    <p><b>生效日期：</b>2026-12-08 · <b>适用于：</b>claudito 软件、本网站以及注册表与更新服务（合称“本服务”）。</p>
+    <ol>
+      <li><b>接受条款。</b>通过下载、安装或以其他方式访问本服务，您（“用户”）即与 Claudito 项目（“Claudito”、“我们”）订立具有法律约束力的协议。如果您不同意本条款，请勿安装或使用本服务。在修订后的条款公布后继续使用即构成接受。</li>
+      <li><b>许可授予；限制。</b>在遵守本条款的前提下，Claudito 授予您一项有限的、非独占的、不可转让的、不可再许可的、可撤销的许可，以便在您拥有或控制的设备上仅以目标代码形式安装和使用本软件，且仅用于研究、教育和个人学术目的。您不得：(i) 复制（备份除外）、修改、分发、出售、出租或再许可本软件；(ii) 对本软件进行反向工程或反编译，但法律禁止的情形除外；(iii) 移除所有权声明；(iv) 利用本服务向第三方提供托管或服务局访问；或 (v) 出租、转售本服务的访问权限或从中牟利。</li>
+      <li><b>知识产权。</b>本服务是 Claudito 项目的专有财产，受版权、商业秘密及其他法律保护。“免费”仅指价格，不赋予任何所有权。由本服务根据您的输入生成的内容——文档、参考文献目录、参考数据——始终归您独家所有。</li>
+      <li><b>可接受的使用；禁止的行为。</b>您只能将本服务用于其预定目的：以诚实正直的方式协助研究者发现、组织、撰写、引用和发表学术成果。您不得利用本服务：(i) 捏造、伪造数据、证据、引用或署名，或进行虚假署名；(ii) 抄袭或洗白抄袭内容，或规避相似度检测；(iii) 生成欺骗性的同行评审报告、审稿意见或编辑决定，或冒充任何个人；(iv) 规避或协助他人规避期刊、机构或资助方关于使用人工智能的政策；(v) 探测、干扰或滥用共享的团队基础设施、注册表或更新渠道；(vi) 处理非法内容；或 (vii) 利用本服务的输出开发、训练或基准测试竞争产品。</li>
+      <li><b>执行；暂停；终止。</b>当我们合理认为正在发生严重损害或滥用行为时，我们可自行决定且无需事先通知，暂时或永久暂停、限制或永久撤销您对任何托管或共享服务组件（包括团队同步、注册表、目录和更新渠道）的访问，并将在您提出请求时说明理由。暂停仅适用于共享和托管层；合法安装在您自己设备上的软件副本仍仅受上述许可约束，我们否认任何接触、修改或删除您本地安装或您数据的能力或意图。</li>
+      <li><b>免责声明。</b>本服务按“现状”和“可用”状态提供，包含一切瑕疵，不附带任何形式的保证。在法律允许的最大范围内，Claudito 排除所有明示、默示或法定的保证。本服务呈现的文献计量数据（分区、影响因子、费用、预警名单状态）均转载自在本服务中标明的第三方来源及其版本日期，可能存在错误或过时，仅供定位参考；在依赖这些数据之前，您必须对照官方来源和期刊自身的政策核实所有此类数据。</li>
+      <li><b>责任限制。</b>在法律允许的最大范围内，对于因您使用本服务而引起的或与之相关的任何间接、附带、特殊、后果性或惩罚性损害——包括利润、数据、手稿、商誉或发表机会的丧失——Claudito 概不承担责任。累计赔偿责任不超过一百欧元（€100）。学术出版决策、投稿以及您手稿的内容完全由您自行负责。</li>
+      <li><b>您的数据；备份。</b>本服务的设计使您的研究数据保留在您控制的设备上。由于我们不持有您工作的副本，我们无法为您恢复数据；您须独自负责维护备份。本地可恢复归档和备份分支仅为便利措施，不能替代您自己的备份制度。</li>
+      <li><b>赔偿。</b>您同意就因您违反本条款或适用法律使用本服务，或因您的研究成果而引起的任何索赔、损害、损失和费用（包括合理的律师费），向 Claudito 项目及其贡献者作出赔偿、进行抗辩并使其免受损害。</li>
+      <li><b>出口；制裁。</b>您声明您不位于任何受适用贸易制裁的国家，也不是该类国家的国民，且不会以违反任何出口管制法律的方式使用本服务。</li>
+      <li><b>变更。</b>我们可随时修改、暂停或终止本服务的任何部分。本条款的重大变更将至少在生效前十四（14）天通过版本说明和本网站公布，但法律或安全需要要求立即变更的除外。</li>
+      <li><b>适用法律；管辖权。</b>本条款受葡萄牙法律管辖，排除其冲突法规则。任何争议均应提交葡萄牙埃武拉（Évora）法院专属管辖，除非强制性消费者保护法另有规定。</li>
+      <li><b>联系方式。</b>有关本条款的问题：<b>legal@claudito.org</b>。</li>
+    </ol>
+    <p style="margin-top:6px;color:#8a93a0;font-size:10px">草案，待最终法律顾问审阅后方可正式部署上线；上述八条承诺是本条款具有约束力的精神实质。</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">claudito——宣言随产品一起发布：在任意项目中输入 <b>ethics</b>。 · <a href="index-zh.html">首页</a> · <a href="vs-zh.html">对比市场</a></div></footer>
+
+</body>
+</html>

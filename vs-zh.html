@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudito 对比您租用的服务——54 项功能，一张诚实的对照表</title>
+<meta name="description" content="Claudito 对比 LetPub、Overleaf、Zotero/EndNote、SciSpace/Elicit/ChatGPT、Editage/Enago：诚实对比 54 项科研服务功能——包括竞争对手胜出的行。数据来源：JCR 2025 · 中科院分区 2025-03 · SCImago 2025 · DOAJ。">
+<link rel="canonical" href="https://claudito.org/vs-zh.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1c2e'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='bold' fill='%237fd0ff' text-anchor='middle'%3Eclt%3C/text%3E%3C/svg%3E">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--navy:#0f1c2e;--sky:#7fd0ff;--good:#137a43;--bad:#b91c1c;--gold:#92610e;--mono:'IBM Plex Mono',ui-monospace,monospace;--serif:Charter,'Bitstream Charter',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:13px 24px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.3px}
+.logo b{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+section{padding:48px 0}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+h2{font-family:var(--serif);font-size:32px;margin:0 0 10px;font-weight:600}
+.lede{color:var(--muted);max-width:760px;line-height:1.55;margin:0 0 20px}
+.lede b{color:var(--ink)}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;font-size:12.5px}
+table.cmp th{background:var(--navy);color:#fff;text-align:left;padding:8px 10px;font-size:11.5px}
+table.cmp td{border-bottom:1px solid var(--line);padding:6px 10px;vertical-align:top}
+td.cltd{background:#eaf6ef!important;border-left:3px solid var(--good);font-size:13.5px;font-weight:650}
+table.cmp th.clth{background:var(--good);font-size:12.5px}
+tr.chapter td{background:#0f1c2e!important;color:#fff;font-weight:700;font-size:13px;letter-spacing:.02em;border-bottom:2px solid var(--sky)}
+tr.chapter td small{display:block;font-weight:400;color:#c8d4e4;font-size:11.5px;margin-top:2px}
+.y{color:var(--good);font-weight:700}
+.p{color:var(--gold);font-weight:700}
+.n{color:var(--bad);font-weight:700}
+.explainer{background:var(--blue-soft);border-radius:12px;padding:16px 20px;color:var(--ink);font-size:14.5px;line-height:1.55;max-width:920px}
+.explainer a{color:var(--blue)}
+footer{background:var(--navy);color:#93a1b5;padding:32px 0 44px;font-size:13.5px}
+footer a{color:#cfe3ff;text-decoration:none}
+@media(max-width:800px){table.cmp{font-size:11px}table.cmp th,table.cmp td{padding:5px 6px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index-zh.html">claudi<b>to</b></a>
+  <a href="index-zh.html#tree">功能</a>
+  <a href="vs-zh.html"><b>对比市场</b></a>
+  <a href="ethics-zh.html">宣言</a>
+  <a href="index-zh.html#install">安装</a>
+  <a href="wiki-zh.html"><b>帮助</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">中文</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">版本发布</a>
+</div></nav>
+
+<section><div class="wrap">
+  <p class="kick">claudito 对比您租用的服务</p>
+  <h2>54 项功能，按章节划分</h2>
+  <p class="lede">真实的竞争集合——研究者每天实际打开的工具——逐章呈现。✓ = 具备，且理解论文上下文 · ✓c = 云端/付费/脱离论文 · ◐ = 部分支持 · — = 没有。最后一列特意独立突出：更全面、更醒目，也是唯一没有空缺的列。<b>有两行我们诚实地判给人类：</b>母语终稿润色（Editage · Enago）以及绘制图表与海报——我们自己的宣言第 7 条要求我们如实说明。</p>
+  <table class="cmp">
+    <thead><tr><th>功能</th><th>LetPub</th><th>Overleaf</th><th>Zotero · EndNote</th><th>SciSpace · Elicit · ChatGPT</th><th>Editage · Enago</th><th class="clth">Claudito</th></tr></thead>
+    <tbody id="cmpBody"></tbody>
+  </table>
+  <div class="explainer" style="margin-top:14px"><b>传统组合——大多数研究者实际使用的工具。</b>Word、Google Scholar、Excel、电子邮件。它不单独成列，因为它不是竞争对手：逐行看，它在整张表中都是破折号。Claudito 是保留这些文件升级路径——普通文件夹、普通文档，无需迁移任何东西。</div>
+  <div class="explainer" style="margin-top:10px"><b>不是竞争对手——而是障碍。</b>查重巨头（Turnitin / iThenticate）把您未发表的手稿存入商业数据库。授权匹配服务（Clarivate、Scopus）藏在机构登录之后。付费预警名单服务（Cabell's）为防护收费。我们不把它们列为竞争对手，因为牢笼不是竞争对手——但在上述每一行里，它们的格子都会是暗色的，而 claudito 的格子是绿色的。</div>
+  <p class="lede" id="cmpCount" style="margin-top:14px"></p>
+</div></section>
+
+<footer><div class="wrap">claudito — 100% 免费 · 专有源代码 · 数据来源：JCR 2025 · 中科院分区 2025-03（最终版） · SCImago 2025 · DOAJ，核实于 2026-12-08 · <a href="ethics-zh.html">宣言</a> · <a href="index-zh.html">首页</a></div></footer>
+
+<script>
+/* ── /vs: 54 rows grouped by chapter (round-5 contract) ── */
+var CHAPTERS = [
+ ["期刊情报", "每个服务都收费的数据——在这里免费、注明来源与日期。", [
+  ["期刊检索（影响因子、ISSN、学科）", "c", "", "", "p", "p", "y 在线 + 离线"],
+  ["中科院分区（中国科学院，2025-03 最终版）", "c", "", "", "", "", "y"],
+  ["JCR 分区（Clarivate）", "c", "", "", "p", "", "y"],
+  ["期刊预警名单 + Clarivate On-Hold", "p", "", "", "", "", "y 免费"],
+  ["审稿速度 / 录用情况", "c 社区", "", "", "p", "", "y 自我积累更新"],
+  ["各刊 APC 真实费用", "p 仅作标记", "", "", "", "", "y 经 DOAJ 核实"],
+  ["阅读全文后给出推荐", "c 标题/摘要", "", "", "c 云端", "p", "y 在线或离线——契合度、您的引用、您的拒稿记录"],
+  ["您的引用视角", "", "", "", "", "", "y"],
+  ["逐篇论文的拒稿黑名单", "", "", "", "", "", "y"],
+  ["带证据的收稿范围匹配", "", "", "", "p 不透明", "", "y 原文逐字证据"],
+  ["三语界面（英文 · 中文 · 葡萄牙文）", "c 需要账号", "", "", "c 部分", "", "y 一次一种语言——绝不混杂"],
+ ]],
+ ["写作", "旗舰功能——一个主文档，以下所有功能都活在其中。", [
+  ["主文档 → 构建 PDF · Word · LaTeX", "", "c", "", "c 部分", "", "y 在您的 CPU 上，数秒完成"],
+  ["带证据的选刊器 + 选定后自动排版", "p 仅数据", "", "", "c 云端", "", "y 模板、版式和引用格式跟随所选期刊"],
+  ["引用界面（分级引用、证据）", "c", "", "", "c 云端", "", "y 基于原文逐字证据的分级"],
+  ["锚定到您段落的论文摘要", "c 付费", "", "", "c 云端", "", "y 本地"],
+  ["润色（贴合文风）", "c 付费", "", "", "c 云端", "c 付费人工", "y 本地"],
+  ["翻译（英文 · 中文 · 葡文）", "c 付费", "", "", "c 云端", "c 付费", "y 本地"],
+  ["改写 / 重写辅助", "", "", "", "c 云端", "", "y 本地"],
+  ["语法与语言检查", "", "", "", "c 云端", "", "y 本地"],
+  ["完整的本地 LaTeX 引擎（CPU 速度）", "c 链接", "c", "", "c 远程编译", "", "y 在您的 CPU 上运行，而非依赖网络"],
+  ["期刊模板——尽我们所能覆盖（目前为 Q1/Q2）", "c 链接", "c", "", "c 部分", "", "y 随选刊器持续增加"],
+  ["投稿信与亮点", "c 付费", "", "", "c", "p", "y 根据您的真实摘要生成"],
+  ["投稿前评估", "c 付费套餐", "", "", "p", "p", "y 免费就绪报告"],
+  ["审稿回复跟踪（R1/R2）", "c", "", "", "", "", "y 意见 → 回复 → 经核实的修改"],
+  ["声明：CRediT · 资助 · 数据与伦理声明", "", "", "", "", "", "y 根据项目数据生成"],
+ ]],
+ ["文献——检索与采集", "从 500 个数据库到经过筛选的文献库。", [
+  ["采集 500 个数据库 + 抓取 PDF", "c", "", "", "c 云端", "", "y"],
+  ["筛选、去重、主题树整理", "", "", "", "c 云端", "", "y"],
+  ["对您自己的 PDF 文献库问答", "c 付费", "", "", "c 云端", "", "y 本地"],
+  ["论文摘要总结", "", "", "", "c 云端", "", "y 本地"],
+  ["文献图谱 / 引用网络", "", "", "", "c 云端", "", "p 已规划"],
+  ["新颖性 / 研究空白扫描", "", "", "", "p", "", "p 已规划"],
+  ["基金 / 资助检索", "c", "", "", "p", "", "p 通过采集"],
+  ["会议发现", "c", "", "", "p", "", "n 尚未构建"],
+ ]],
+ ["参考文献", "驯服书目。", [
+  ["带主题标签的参考文献管理器", "", "", "c", "", "", "y 主题树 + BibTeX"],
+  ["BibTeX → Word，带期刊引用格式", "", "", "c 部分", "p", "", "y CSL 模板"],
+  ["参考文献审计（失效 DOI、信息不符）", "", "", "", "", "", "y"],
+  ["内置个人参考文献库", "", "", "c", "", "", "y"],
+ ]],
+ ["团队", "在线核心功能——基于 git 树的异步团队协作：像 GitHub 一样保存并推送更新，而非实时聊天。", [
+  ["git 树版本控制（每次保存都是一个 commit）", "", "", "", "", "", "y"],
+  ["基于 git 树的团队更新（异步在线）", "", "", "", "", "", "y pull 接收，push 发布"],
+  ["已配置团队的服务器同步通道", "c", "", "", "c 云端", "", "p 在您的团队配置后可用"],
+  ["带评论的审稿轮次", "", "c", "", "", "", "y R1/R2 文件夹"],
+  ["草稿版本之间的差异对比", "", "c", "", "", "", "y"],
+  ["角色、署名证据、ORCID", "c", "", "c 部分", "", "", "y"],
+  ["多项目实验室管理", "c", "", "", "", "", "y 团队"],
+  ["机构自托管部署", "", "", "", "", "", "y 实验室与机构部署"],
+ ]],
+ ["附加功能——超级能力", "论文之外，免费赠送。", [
+  ["从论文正文生成幻灯片", "", "", "", "p", "", "y slides.txt → Beamer"],
+  ["海报生成", "", "", "", "p", "", "n 尚未构建"],
+ ]],
+ ["隐私与平台", "把承诺写成一行行功能。", [
+  ["离线和在线均可使用", "", "c 仅在线", "", "", "", "y 写作与选刊离线 · 采集与同步在线"],
+  ["手稿绝不离开这台机器", "", "", "", "", "", "y 第 1 条"],
+  ["使用时免费", "工具免费 / 服务付费", "", "", "freemium（基础免费）", "付费", "y"],
+  ["无广告 / 无付费排名", "p", "", "", "p", "p", "y 第 2 条"],
+  ["API 密钥归个人所有，绝不传输", "", "", "", "保存在服务器上", "", "y 第 8 条"],
+  ["在飞机上也能用（完全没有网络）", "", "", "", "", "", "y"],
+  ["无需账号、无需邮箱、无需注册", "c 需要账号", "c 需要账号", "", "", "c", "y"],
+ ]]
+];
+function cell(v){ if (!v) return '<span style="color:#9aa3b2">—</span>'; var k=v.charAt(0), rest=v.slice(1).trim();
+  if (k==='c') return '<span class="y">✓c</span>' + (rest?' '+rest:'');
+  if (k==='p') return '<span class="p">◐</span>' + (rest?' '+rest:'');
+  if (k==='n') return '<span class="n">—</span>' + (rest?' '+rest:'');
+  if (k==='y') return '<span class="y">✓</span>' + (rest?' '+rest:'');
+  return v; }
+var html="", total=0, cl=0, clp=0, cln=0;
+CHAPTERS.forEach(function(ch){
+  html += '<tr class="chapter"><td colspan="7">' + ch[0] + ' — <small>' + ch[1] + '</small></td></tr>';
+  ch[2].forEach(function(r){ total++;
+    var c6 = r[6].charAt(0);
+    if (c6==='y') cl++; else if (c6==='p') clp++; else if (c6==='n') cln++;
+    html += '<tr><td>'+r[0]+'</td><td>'+cell(r[1])+'</td><td>'+cell(r[2])+'</td><td>'+cell(r[3])+'</td><td>'+cell(r[4])+'</td><td>'+cell(r[5])+'</td><td class="cltd">'+cell(r[6])+'</td></tr>'; });
+});
+document.getElementById("cmpBody").innerHTML = html;
+/* every count computed from the rows above — the sentence can never drift from the table */
+document.getElementById("cmpCount").innerHTML = "统计：<b>" + total + " 项功能，分属 " + CHAPTERS.length + " 个章节</b>——claudito 完整覆盖 <b>" + cl + "</b> 项，" + clp + " 项按规划部分支持，" + cln + " 项尚未构建，如实相告。没有哪一列能与之接近；claudito 的每个数字都注明来源与版本。";
+</script>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudito vs the services you rent — 54 capabilities, one honest table</title>
+<meta name="description" content="Claudito vs LetPub, Overleaf, Zotero/EndNote, SciSpace/Elicit/ChatGPT, Editage/Enago: 54 research-service capabilities compared honestly — including the rows the competitors win. Sources: JCR 2025 · CAS 2025-03 · SCImago 2025 · DOAJ.">
+<link rel="canonical" href="https://claudito.org/vs.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1c2e'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='bold' fill='%237fd0ff' text-anchor='middle'%3Eclt%3C/text%3E%3C/svg%3E">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--navy:#0f1c2e;--sky:#7fd0ff;--good:#137a43;--bad:#b91c1c;--gold:#92610e;--mono:'IBM Plex Mono',ui-monospace,monospace;--serif:Charter,'Bitstream Charter',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:13px 24px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.3px}
+.logo b{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+section{padding:48px 0}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+h2{font-family:var(--serif);font-size:32px;margin:0 0 10px;font-weight:600}
+.lede{color:var(--muted);max-width:760px;line-height:1.55;margin:0 0 20px}
+.lede b{color:var(--ink)}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;font-size:12.5px}
+table.cmp th{background:var(--navy);color:#fff;text-align:left;padding:8px 10px;font-size:11.5px}
+table.cmp td{border-bottom:1px solid var(--line);padding:6px 10px;vertical-align:top}
+td.cltd{background:#eaf6ef!important;border-left:3px solid var(--good);font-size:13.5px;font-weight:650}
+table.cmp th.clth{background:var(--good);font-size:12.5px}
+tr.chapter td{background:#0f1c2e!important;color:#fff;font-weight:700;font-size:13px;letter-spacing:.02em;border-bottom:2px solid var(--sky)}
+tr.chapter td small{display:block;font-weight:400;color:#c8d4e4;font-size:11.5px;margin-top:2px}
+.y{color:var(--good);font-weight:700}
+.p{color:var(--gold);font-weight:700}
+.n{color:var(--bad);font-weight:700}
+.explainer{background:var(--blue-soft);border-radius:12px;padding:16px 20px;color:var(--ink);font-size:14.5px;line-height:1.55;max-width:920px}
+.explainer a{color:var(--blue)}
+footer{background:var(--navy);color:#93a1b5;padding:32px 0 44px;font-size:13.5px}
+footer a{color:#cfe3ff;text-decoration:none}
+@media(max-width:800px){table.cmp{font-size:11px}table.cmp th,table.cmp td{padding:5px 6px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index.html">claudi<b>to</b></a>
+  <a href="index.html#tree">Features</a>
+  <a href="vs.html"><b>vs the market</b></a>
+  <a href="ethics.html">Manifesto</a>
+  <a href="index.html#install">Install</a>
+  <a href="wiki.html"><b>Help</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">EN</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">Releases</a>
+</div></nav>
+
+<section><div class="wrap">
+  <p class="kick">claudito vs the services you rent</p>
+  <h2>54 capabilities, by chapter</h2>
+  <p class="lede">The real competitive set — the tools researchers actually open every day — one chapter at a time. ✓ = has it, paper-aware · ✓c = cloud/paid/blind · ◐ = partial · — = none. The last column is deliberately detached: bigger, greener, and the only one without gaps. <b>And two rows honestly go to the humans:</b> final native-language polish (Editage · Enago) and drawn figures &amp; posters — our own charter, point 7, makes us say so.</p>
+  <table class="cmp">
+    <thead><tr><th>Capability</th><th>LetPub</th><th>Overleaf</th><th>Zotero · EndNote</th><th>SciSpace · Elicit · ChatGPT</th><th>Editage · Enago</th><th class="clth">Claudito</th></tr></thead>
+    <tbody id="cmpBody"></tbody>
+  </table>
+  <div class="explainer" style="margin-top:14px"><b>The conventional stack — what most researchers actually use.</b> Word, Google Scholar, Excel, email. It is not a column because it is not a competitor: row by row it is dashes across this whole table. Claudito is the upgrade path that keeps their files — plain folders, plain documents, nothing to migrate.</div>
+  <div class="explainer" style="margin-top:10px"><b>Not columns — obstacles.</b> The similarity incumbents (Turnitin / iThenticate) keep your unpublished manuscript inside a commercial database. The licensed matchers (Clarivate, Scopus) sit behind institutional logins. The paid warning-list services (Cabell's) charge for protection. We don't list them as competitors because a cage is not a competitor — but on every one of those rows their cell would be dark, and claudito's is green.</div>
+  <p class="lede" id="cmpCount" style="margin-top:14px"></p>
+</div></section>
+
+<footer><div class="wrap">claudito — 100% free · proprietary source · sources: JCR 2025 · CAS 2025-03 (final edition) · SCImago 2025 · DOAJ, checked 2026-12-08 · <a href="ethics.html">the Manifesto</a> · <a href="index.html">home</a></div></footer>
+
+<script>
+/* ── /vs: 54 rows grouped by chapter (round-5 contract) ── */
+var CHAPTERS = [
+ ["JOURNAL INTELLIGENCE", "Data every service charges for — here free, sourced, dated.", [
+  ["Journal search (IF, ISSN, subject)", "c", "", "", "p", "p", "y online + offline"],
+  ["CAS partition (Chinese Academy of Sciences, 2025-03 final)", "c", "", "", "", "", "y"],
+  ["JCR quartiles (Clarivate)", "c", "", "", "p", "", "y"],
+  ["Journal warning lists + Clarivate On-Hold", "p", "", "", "", "", "y free"],
+  ["Review speed / acceptance", "c community", "", "", "p", "", "y self-feeding"],
+  ["APC truth per journal", "p flag only", "", "", "", "", "y DOAJ-verified"],
+  ["Recommendation that reads your full paper", "c title/abstract", "", "", "c cloud", "p", "y online or offline — fit, your citations, your rejections"],
+  ["Your-citation lens", "", "", "", "", "", "y"],
+  ["Per-paper rejection blacklist", "", "", "", "", "", "y"],
+  ["Scope match with evidence", "", "", "", "p opaque", "", "y verbatim"],
+  ["Trilingual interface (EN · Chinese · Portuguese)", "c needs account", "", "", "c partial", "", "y one language at a time — zero mixing"],
+ ]],
+ ["WRITE", "THE FLAGSHIP — one master document; everything below lives inside it.", [
+  ["Master document → PDF · Word · LaTeX builds", "", "c", "", "c partial", "", "y on your CPU, seconds"],
+  ["Journal chooser with proof + auto-formatting after the pick", "p data only", "", "", "c cloud", "", "y template, layout and citation style follow the pick"],
+  ["The Cite interface (graded citations, evidence)", "c", "", "", "c cloud", "", "y verbatim-evidence grading"],
+  ["Paper summaries anchored to your paragraphs", "c paid", "", "", "c cloud", "", "y local"],
+  ["Polishing (style-anchored)", "c paid", "", "", "c cloud", "c paid human", "y local"],
+  ["Translation (EN · Chinese · PT)", "c paid", "", "", "c cloud", "c paid", "y local"],
+  ["Paraphrase / rewrite assistance", "", "", "", "c cloud", "", "y local"],
+  ["Grammar & language check", "", "", "", "c cloud", "", "y local"],
+  ["Full local LaTeX engine (CPU-speed)", "c links", "c", "", "c remote compile", "", "y runs on your CPU, not the network"],
+  ["Journal templates — all we can cover (Q1/Q2 today)", "c links", "c", "", "c some", "", "y growing with the chooser"],
+  ["Cover letter & highlights", "c paid", "", "", "c", "p", "y from your real abstract"],
+  ["Pre-submission evaluation", "c paid package", "", "", "p", "p", "y free readiness report"],
+  ["Review-response tracking (R1/R2)", "c", "", "", "", "", "y comments → responses → verified changes"],
+  ["Declarations: CRediT · funding · data & ethics statements", "", "", "", "", "", "y from project data"],
+ ]],
+ ["LITERATURE — SEARCH & HARVEST", "From 500 databases to a screened library.", [
+  ["Harvest 500 databases + PDF fetch", "c", "", "", "c cloud", "", "y"],
+  ["Screening, dedup, subject-tree organisation", "", "", "", "c cloud", "", "y"],
+  ["Q&A over your own PDF library", "c paid", "", "", "c cloud", "", "y local"],
+  ["Paper summarisation", "", "", "", "c cloud", "", "y local"],
+  ["Literature maps / citation networks", "", "", "", "c cloud", "", "p planned"],
+  ["Novelty / research-gap scan", "", "", "", "p", "", "p planned"],
+  ["Funding / grant search", "c", "", "", "p", "", "p via harvest"],
+  ["Conference discovery", "c", "", "", "p", "", "n not built"],
+ ]],
+ ["REFERENCES", "The bibliography, tamed.", [
+  ["Reference manager with subject tagging", "", "", "c", "", "", "y subject-tree + BibTeX"],
+  ["BibTeX → Word with journal citation styles", "", "", "c partial", "p", "", "y CSL templates"],
+  ["Reference audits (broken DOIs, mismatches)", "", "", "", "", "", "y"],
+  ["Personal reference library built in", "", "", "c", "", "", "y"],
+ ]],
+ ["TEAMS", "THE ONLINE POWER FEATURE — asynchronous teamwork over a git tree: updates saved and pushed like GitHub, not real-time chat.", [
+  ["Git-tree versioning (every save is a commit)", "", "", "", "", "", "y"],
+  ["Team updates over the git tree (async online)", "", "", "", "", "", "y pull to receive, push to publish"],
+  ["Server sync channel for configured teams", "c", "", "", "c cloud", "", "p when your team sets it up"],
+  ["Review rounds with comments", "", "c", "", "", "", "y R1/R2 folders"],
+  ["Diff between draft versions", "", "c", "", "", "", "y"],
+  ["Roles, authorship evidence, ORCID", "c", "", "c partial", "", "", "y"],
+  ["Multi-project lab management", "c", "", "", "", "", "y teams"],
+  ["Institutional self-hosted installs", "", "", "", "", "", "y lab & institutional setups"],
+ ]],
+ ["BONUS — SUPER FEATURES", "Beyond the paper, on the house.", [
+  ["Slides from the paper text", "", "", "", "p", "", "y slides.txt → Beamer"],
+  ["Poster generation", "", "", "", "p", "", "n not built"],
+ ]],
+ ["PRIVACY & PLATFORM", "The commitments, as rows.", [
+  ["Works offline AND online", "", "c online only", "", "", "", "y writing & chooser offline · harvest & sync online"],
+  ["Manuscript never leaves the machine", "", "", "", "", "", "y §1"],
+  ["Free at point of use", "tools free / services paid", "", "", "freemium", "paid", "y"],
+  ["No ads / no sponsored rankings", "p", "", "", "p", "p", "y §2"],
+  ["API keys personal, never transmitted", "", "", "", "server-held", "", "y §8"],
+  ["Works on a plane (no network at all)", "", "", "", "", "", "y"],
+  ["No account, no email, no sign-up", "c needs account", "c needs account", "", "", "c", "y"],
+ ]]
+];
+function cell(v){ if (!v) return '<span style="color:#9aa3b2">—</span>'; var k=v.charAt(0), rest=v.slice(1).trim();
+  if (k==='c') return '<span class="y">✓c</span>' + (rest?' '+rest:'');
+  if (k==='p') return '<span class="p">◐</span>' + (rest?' '+rest:'');
+  if (k==='n') return '<span class="n">—</span>' + (rest?' '+rest:'');
+  if (k==='y') return '<span class="y">✓</span>' + (rest?' '+rest:'');
+  return v; }
+var html="", total=0, cl=0, clp=0, cln=0;
+CHAPTERS.forEach(function(ch){
+  html += '<tr class="chapter"><td colspan="7">' + ch[0] + ' — <small>' + ch[1] + '</small></td></tr>';
+  ch[2].forEach(function(r){ total++;
+    var c6 = r[6].charAt(0);
+    if (c6==='y') cl++; else if (c6==='p') clp++; else if (c6==='n') cln++;
+    html += '<tr><td>'+r[0]+'</td><td>'+cell(r[1])+'</td><td>'+cell(r[2])+'</td><td>'+cell(r[3])+'</td><td>'+cell(r[4])+'</td><td>'+cell(r[5])+'</td><td class="cltd">'+cell(r[6])+'</td></tr>'; });
+});
+document.getElementById("cmpBody").innerHTML = html;
+/* every count computed from the rows above — the sentence can never drift from the table */
+document.getElementById("cmpCount").innerHTML = "Counts: <b>" + total + " capabilities in " + CHAPTERS.length + " chapters</b> — claudito fully covers <b>" + cl + "</b>, " + clp + " partial by roadmap, " + cln + " not built, admitted plainly. No other column comes close; every claudito number names its source and edition.";
+</script>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki de Ajuda do Claudito — instalação, primeiro projeto, documentos, resolução de problemas</title>
+<meta name="description" content="Wiki de ajuda do Claudito: instalação no Windows, macOS e Linux, o seu primeiro projeto, recolha de artigos, geração de LaTeX/Word/PDF, o Writer, privacidade e resolução de problemas.">
+<link rel="canonical" href="https://claudito.org/wiki-pt.html">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--mono:'IBM Plex Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+nav{border-bottom:1px solid var(--line);background:var(--card)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:14px 24px;max-width:960px}
+.logo{font-weight:700;font-size:20px;color:var(--blue);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:6px;font-weight:600;font-size:14px;text-decoration:none}
+header{padding:48px 0 24px}
+h1{font-size:34px;letter-spacing:-0.3px}
+.lede{color:var(--muted);margin-top:8px}
+h2{font-size:22px;margin:36px 0 12px;padding-top:24px;border-top:1px solid var(--line)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:0}
+summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:15px;list-style:none}
+summary::before{content:"+";color:var(--blue);font-weight:700;margin-right:10px}
+details[open] summary::before{content:"–"}
+details .a{padding:0 18px 16px 40px;color:var(--muted);font-size:14.5px}
+code{font-family:var(--mono);background:var(--blue-soft);padding:1px 6px;border-radius:4px;font-size:13.5px}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;margin-top:48px}
+footer a{color:var(--blue);text-decoration:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index-pt.html">claudito</a>
+  <a href="index-pt.html#install">Instalação</a>
+  <a href="index-pt.html#tutorial">Primeiros 10 minutos</a>
+  <a href="vs-pt.html">vs o mercado</a>
+  <a href="ethics-pt.html">Manifesto</a>
+  <a href="wiki-pt.html"><b>Ajuda</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">PT</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">Releases</a>
+</div></nav>
+
+<header><div class="wrap">
+  <h1>Wiki de ajuda</h1>
+  <p class="lede">Cada pergunta, uma resposta. Se faltar a sua, <a href="https://github.com/Pedrofariaeva/claudito-site/issues" style="color:var(--blue)">abra uma issue</a> e ela será adicionada.</p>
+</div></header>
+
+<main><div class="wrap">
+
+<h2>Primeiros passos</h2>
+
+<details><summary>O que é o claudito?</summary><div class="a">Uma <b>ferramenta gratuita de linha de comandos, local-first</b>, para investigação académica — não é um agente de IA nem um serviço na nuvem. Vive dentro da pasta do seu projeto: recolhe artigos das bases de dados das editoras, organiza as suas referências BibTeX e gera os seus documentos (LaTeX, Word, PDF). Não é uma aplicação web — este site é apenas o ponto de partida; a ferramenta corre no seu terminal.</div></details>
+
+<details><summary>De que preciso antes de instalar?</summary><div class="a">Windows 10/11, macOS ou Linux, e cinco minutos. O instalador de uma linha verifica tudo o resto por si e avisa-o se faltar alguma coisa.</div></details>
+
+<details><summary>Como instalo?</summary><div class="a">Com a linha correspondente à sua plataforma na <a href="index-pt.html#install" style="color:var(--blue)">secção de instalação</a> da página inicial. O instalador tenta primeiro o GitHub e passa automaticamente para o espelho GitLab, por isso uma rede bloqueada não é um beco sem saída.</div></details>
+
+<details><summary>Como inicio uma sessão?</summary><div class="a">Abra um terminal dentro da sua pasta de investigação e escreva <code>clt</code>. Tudo o que o claudito faz acontece nessa pasta — nunca sai para outras partes do seu disco.</div></details>
+
+<details><summary>Como crio o meu primeiro projeto?</summary><div class="a">Dentro da sessão, escreva <code>new project</code>. O Claudito cria a estrutura — <code>Project plan/</code>, <code>Documents/</code>, <code>references/</code>, <code>latex/</code> — e um tutorial guiado acompanha-o pelos primeiros passos, verificando se cada um ficou realmente feito.</div></details>
+
+<h2>Uso quotidiano</h2>
+
+<details><summary>Onde escrevo, afinal?</summary><div class="a">Em <code>Project plan/Project.txt</code> — um único ficheiro-mestre de texto simples. Títulos em estilo Markdown, alguns fragmentos de LaTeX se quiser, e linhas que começam por <code>//</code> para notas privadas que nunca aparecem no resultado. Nunca escreve LaTeX, a menos que queira.</div></details>
+
+<details><summary>Como obtenho os meus ficheiros PDF, Word e LaTeX?</summary><div class="a">Escreva <code>build</code>. O Claudito compila o ficheiro-mestre para <code>latex/build/main.pdf</code>, um ficheiro Word e o código-fonte LaTeX — os três a partir do mesmo texto, sempre sincronizados.</div></details>
+
+<details><summary>O que é o Writer?</summary><div class="a">Escreva <code>writer</code> e uma janela de escrita local abre-se no seu navegador (continua offline, continua no seu computador). Escreve texto simples, escolhe um modelo de revista ou conferência da lista, e o claudito aplica a formatação — nunca toca nas regras de estilo da revista.</div></details>
+
+<details><summary>Consegue fazer slides?</summary><div class="a">Sim — escreva <code>presentation</code> e o claudito gera uma apresentação em PDF a partir do mesmo documento-mestre. O mesmo conteúdo, outro formato, sem PowerPoint.</div></details>
+
+<details><summary>Como funciona a recolha de artigos?</summary><div class="a">Escreva <code>harvest</code> com o seu tema, e o claudito pesquisa nas bases de dados das editoras (Scopus, ScienceDirect, Springer, IEEE, ACM, Wiley…), descarrega os artigos para <code>references/</code> organizados por tema e cria uma entrada BibTeX limpa para cada um. A lista restrita selecionada fica separada do conjunto recolhido.</div></details>
+
+<details><summary>Como atualizo o claudito?</summary><div class="a">O Claudito verifica se há novas releases e pode atualizar-se a si próprio. Pode também voltar sempre a correr a linha de instalação mais recente — os seus projetos nunca são tocados por uma atualização.</div></details>
+
+<h2>O seletor de periódicos</h2>
+
+<details><summary>Como escolho um periódico para o meu artigo?</summary><div class="a">No Writer, clique em <code>Choose your publisher</code>. O seletor lê o seu artigo e mostra os 20 periódicos mais adequados, cada um com as suas provas ao lado: quartil JCR, partição CAS (中科院分区), fator de impacto, quantas vezes <b>você</b> o cita, e a situação de taxas. Ordene até cinco; o build — modelo, layout, estilo de citação — segue automaticamente o nº 1.</div></details>
+
+<details><summary>O que são as colunas CAS e JCR?</summary><div class="a">Os dois sistemas de indexação que contam, lado a lado: <b>CAS</b> é a partição da Academia Chinesa de Ciências (中科院分区, edição 2025-03 — a última publicada) e <b>JCR</b> é o quartil do Journal Citation Reports da Clarivate (2025). Cada valor indica a sua fonte e edição — nunca um "Q1" nu.</div></details>
+
+<details><summary>O que é a coluna "Você cita"?</summary><div class="a">Quantas vezes <b>você</b> cita cada periódico neste artigo, contado a partir das suas próprias etiquetas <code>[CITE:]</code> — não a contagem global de citações do periódico. Um periódico que você já cita costuma ser uma boa escolha para o próximo artigo.</div></details>
+
+<details><summary>Um periódico rejeitou o meu artigo — posso deixar de o ver?</summary><div class="a">Sim. Clique no <code>✕</code> no fim da linha: ele passa para a faixa <i>Rejeitado para este artigo</i> com a data, oculto das sugestões só para <b>este</b> artigo. Os seus outros projetos continuam a vê-lo, e pode restaurá-lo a qualquer momento.</div></details>
+
+<details><summary>O que é o acceptance-rates.csv?</summary><div class="a">Um pequeno ficheiro onde vivem as taxas de aceitação reportadas pela comunidade. Quando existe, o seletor mostra uma coluna <i>Aceitação %</i>; os resultados das suas próprias submissões alimentam-na com o tempo.</div></details>
+
+<details><summary>Como mudo o idioma?</summary><div class="a">Com o botão <b>EN · 中文 · PT</b> — um idioma de cada vez, nunca misturados. Os nomes dos periódicos ficam em inglês: são nomes próprios.</div></details>
+
+<h2>Privacidade e segurança</h2>
+
+<details><summary>O claudito é um agente de IA?</summary><div class="a">Não. É uma ferramenta de linha de comandos que executa as funções que lhe pedir. Algumas funções consultam um modelo para responder a uma pergunta (este resumo enquadra-se na sua pesquisa?). O modelo não pode executar funções, chamar APIs nem tocar nos seus PDFs em texto integral — o código do próprio claudito executa cada ação. E nunca escreve o artigo por si.</div></details>
+
+<details><summary>Alguma coisa sai do meu computador?</summary><div class="a">Apenas duas coisas, e ambas por sua escolha: (1) as consultas de pesquisa bibliográfica, para as bases de dados das editoras que pediu para pesquisar; (2) se ligar pessoalmente uma chave de modelo na nuvem (Kimi, Claude), os títulos e resumos vão para esse fornecedor como perguntas de triagem — nunca o texto integral, e sob os termos desse fornecedor para a sua conta. Com os modelos locais predefinidos (Ollama), nada sai do computador. O seu texto, as suas referências, os PDFs e os documentos gerados ficam no seu computador ou no seu próprio GitLab/Gitee privado. Sem conta, sem telemetria, sem nuvem.</div></details>
+
+<details><summary>Os membros da equipa partilham chaves de API?</summary><div class="a">Nunca. Cada membro da equipa usa as suas próprias chaves pessoais (APIs das editoras, modelos). As chaves nunca são partilhadas nem reencaminhadas pela ferramenta. A sincronização de equipa passa pela conta privada de GitLab/Gitee de cada utilizador — o claudito não tem servidor e não recolhe nada. As atualizações fluem num só sentido: da página de releases para si.</div></details>
+
+<details><summary>O que acontece se algo correr mal a meio de uma edição?</summary><div class="a">O Claudito arquiva o <code>Project.txt</code> antes de cada alteração — a pasta <code>Project plan/archive/</code> é um histórico completo de instantâneos. Pode sempre voltar atrás; nada é alguma vez sobrescrito sem uma cópia.</div></details>
+
+<details><summary>Posso colocar a pasta do meu projeto sob git ou no Dropbox?</summary><div class="a">Sim — um projeto claudito é uma pasta comum. Pode versioná-la, comprimi-la em zip, sincronizá-la, levá-la numa pen USB. O Claudito também tem a sua própria sincronização de equipa, se preferir manter tudo dentro da ferramenta.</div></details>
+
+<h2>Para laboratórios e instituições</h2>
+
+<details><summary>O nosso laboratório pode instalar o claudito em computadores internos?</summary><div class="a">Sim. O Claudito pode ser configurado nos computadores internos de um laboratório, com saídas controladas para computadores pessoais — através da linha de comandos ou de uma interface dedicada construída para a sua configuração. Este tipo de instalação é feito em conjunto com o responsável, não em autosserviço: <a href="mailto:997111@hainanu.edu.cn" style="color:var(--blue)">entre em contacto</a> descrevendo o seu laboratório e o que precisa.</div></details>
+
+<h2>Resolução de problemas</h2>
+
+<details><summary>Algo se comportou de forma estranha — onde vejo primeiro?</summary><div class="a">Em <code>clauditoArchive/logs/</code> dentro do projeto. Cada sessão fica aí registada, incluindo o que o claudito fez e porquê. A maioria dos mistérios termina nesses ficheiros.</div></details>
+
+<details><summary>Como reporto um problema ou peço uma funcionalidade?</summary><div class="a">Abra uma issue no <a href="https://github.com/Pedrofariaeva/claudito-site/issues" style="color:var(--blue)">repositório claudito-site</a>. Descreva o que escreveu, o que esperava e o que aconteceu — uma cópia das linhas relevantes de <code>clauditoArchive/logs/</code> ajuda enormemente.</div></details>
+
+</div></main>
+
+<footer><div class="wrap">
+  <p><b>claudito</b> — ferramenta de "Assistente Perfeito" para Investigação Académica · 100% gratuito · licença proprietária</p>
+  <p><a href="index-pt.html">Início</a> · <a href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">Última release</a> · Desenvolvido por Pedro Faria, Universidade de Hainan 海南大学</p>
+</div></footer>
+
+</body>
+</html>

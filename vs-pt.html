@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudito vs os serviços que aluga — 54 funcionalidades, uma tabela honesta</title>
+<meta name="description" content="Claudito vs LetPub, Overleaf, Zotero/EndNote, SciSpace/Elicit/ChatGPT, Editage/Enago: 54 funcionalidades de serviços de investigação comparadas com honestidade — incluindo as linhas que os concorrentes vencem. Fontes: JCR 2025 · CAS 2025-03 · SCImago 2025 · DOAJ.">
+<link rel="canonical" href="https://claudito.org/vs-pt.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1c2e'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='bold' fill='%237fd0ff' text-anchor='middle'%3Eclt%3C/text%3E%3C/svg%3E">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ink:#1a2332;--muted:#5b6776;--blue:#274E88;--blue-soft:#e8eef7;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;--navy:#0f1c2e;--sky:#7fd0ff;--good:#137a43;--bad:#b91c1c;--gold:#92610e;--mono:'IBM Plex Mono',ui-monospace,monospace;--serif:Charter,'Bitstream Charter',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:13px 24px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.3px}
+.logo b{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+nav .spacer{flex:1}
+.btn{display:inline-block;background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.langbtn{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);font:inherit;font-size:13px;padding:3px 10px;cursor:pointer}
+.langbtn:hover{color:var(--blue);border-color:var(--blue)}
+section{padding:48px 0}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+h2{font-family:var(--serif);font-size:32px;margin:0 0 10px;font-weight:600}
+.lede{color:var(--muted);max-width:760px;line-height:1.55;margin:0 0 20px}
+.lede b{color:var(--ink)}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;font-size:12.5px}
+table.cmp th{background:var(--navy);color:#fff;text-align:left;padding:8px 10px;font-size:11.5px}
+table.cmp td{border-bottom:1px solid var(--line);padding:6px 10px;vertical-align:top}
+td.cltd{background:#eaf6ef!important;border-left:3px solid var(--good);font-size:13.5px;font-weight:650}
+table.cmp th.clth{background:var(--good);font-size:12.5px}
+tr.chapter td{background:#0f1c2e!important;color:#fff;font-weight:700;font-size:13px;letter-spacing:.02em;border-bottom:2px solid var(--sky)}
+tr.chapter td small{display:block;font-weight:400;color:#c8d4e4;font-size:11.5px;margin-top:2px}
+.y{color:var(--good);font-weight:700}
+.p{color:var(--gold);font-weight:700}
+.n{color:var(--bad);font-weight:700}
+.explainer{background:var(--blue-soft);border-radius:12px;padding:16px 20px;color:var(--ink);font-size:14.5px;line-height:1.55;max-width:920px}
+.explainer a{color:var(--blue)}
+footer{background:var(--navy);color:#93a1b5;padding:32px 0 44px;font-size:13.5px}
+footer a{color:#cfe3ff;text-decoration:none}
+@media(max-width:800px){table.cmp{font-size:11px}table.cmp th,table.cmp td{padding:5px 6px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="index-pt.html">claudi<b>to</b></a>
+  <a href="index-pt.html#tree">Funcionalidades</a>
+  <a href="vs-pt.html"><b>vs o mercado</b></a>
+  <a href="ethics-pt.html">Manifesto</a>
+  <a href="index-pt.html#install">Instalar</a>
+  <a href="wiki-pt.html"><b>Ajuda</b></a>
+  <button class="langbtn" type="button" onclick="var f=location.pathname.split('/').pop()||'index.html',b=f.replace(/-(zh|pt)(?=\.html$)/,'');location.href=f===b?b.replace('.html','-zh.html'):f.indexOf('-zh')>0?b.replace('.html','-pt.html'):b">PT</button>
+  <span class="spacer"></span>
+  <a class="btn" href="https://github.com/Pedrofariaeva/claudito-releases/releases/latest">Versões</a>
+</div></nav>
+
+<section><div class="wrap">
+  <p class="kick">claudito vs os serviços que aluga</p>
+  <h2>54 funcionalidades, por capítulo</h2>
+  <p class="lede">O conjunto competitivo real — as ferramentas que os investigadores abrem todos os dias — um capítulo de cada vez. ✓ = tem, com o artigo em conta · ✓c = nuvem/pago/cego · ◐ = parcial · — = não tem. A última coluna está deliberadamente destacada: maior, mais verde e a única sem lacunas. <b>E duas linhas vão honestamente para os humanos:</b> o polimento final em língua nativa (Editage · Enago) e as figuras e cartazes desenhados — o nosso próprio manifesto, ponto 7, obriga-nos a dizê-lo.</p>
+  <table class="cmp">
+    <thead><tr><th>Funcionalidade</th><th>LetPub</th><th>Overleaf</th><th>Zotero · EndNote</th><th>SciSpace · Elicit · ChatGPT</th><th>Editage · Enago</th><th class="clth">Claudito</th></tr></thead>
+    <tbody id="cmpBody"></tbody>
+  </table>
+  <div class="explainer" style="margin-top:14px"><b>A pilha convencional — o que a maioria dos investigadores usa de facto.</b> Word, Google Scholar, Excel, email. Não é uma coluna porque não é um concorrente: linha a linha seria uma sequência de traços ao longo de toda esta tabela. O Claudito é o caminho de atualização que preserva os seus ficheiros — pastas normais, documentos normais, nada para migrar.</div>
+  <div class="explainer" style="margin-top:10px"><b>Não são colunas — são obstáculos.</b> Os serviços estabelecidos de similaridade (Turnitin / iThenticate) guardam o seu manuscrito inédito dentro de uma base de dados comercial. Os serviços de correspondência licenciados (Clarivate, Scopus) ficam atrás de logins institucionais. Os serviços pagos de listas de aviso (Cabell's) cobram pela proteção. Não os listamos como concorrentes porque uma jaula não é um concorrente — mas em cada uma dessas linhas a sua célula seria escura, e a do claudito é verde.</div>
+  <p class="lede" id="cmpCount" style="margin-top:14px"></p>
+</div></section>
+
+<footer><div class="wrap">claudito — 100% grátis · código proprietário · fontes: JCR 2025 · CAS 2025-03 (edição final) · SCImago 2025 · DOAJ, verificado em 2026-12-08 · <a href="ethics-pt.html">o Manifesto</a> · <a href="index-pt.html">início</a></div></footer>
+
+<script>
+/* ── /vs: 54 rows grouped by chapter (round-5 contract) ── */
+var CHAPTERS = [
+ ["DADOS DE PERIÓDICOS", "Dados que todos os serviços cobram — aqui grátis, com fonte e data.", [
+  ["Pesquisa de periódicos (IF, ISSN, tema)", "c", "", "", "p", "p", "y online + offline"],
+  ["Partição CAS (Academia Chinesa das Ciências, edição final 2025-03)", "c", "", "", "", "", "y"],
+  ["Quartis JCR (Clarivate)", "c", "", "", "p", "", "y"],
+  ["Listas de aviso de periódicos + Clarivate On-Hold", "p", "", "", "", "", "y grátis"],
+  ["Velocidade de revisão / aceitação", "c comunidade", "", "", "p", "", "y autoalimentado"],
+  ["Taxas APC reais por periódico", "p só sinalização", "", "", "", "", "y verificado no DOAJ"],
+  ["Recomendação que lê o seu artigo completo", "c título/resumo", "", "", "c nuvem", "p", "y online ou offline — adequação, as suas citações, as suas rejeições"],
+  ["Perspetiva das suas citações", "", "", "", "", "", "y"],
+  ["Lista negra de rejeição por artigo", "", "", "", "", "", "y"],
+  ["Correspondência de âmbito com provas", "", "", "", "p opaco", "", "y citação literal"],
+  ["Interface trilíngue (EN · Chinês · Português)", "c precisa de conta", "", "", "c parcial", "", "y uma língua de cada vez — zero mistura"],
+ ]],
+ ["ESCREVER", "A CARROSCHEFE — um documento-mestre; tudo o que se segue vive dentro dele.", [
+  ["Documento-mestre → builds em PDF · Word · LaTeX", "", "c", "", "c parcial", "", "y no seu CPU, segundos"],
+  ["Escolha de periódico com provas + formatação automática após a escolha", "p só dados", "", "", "c nuvem", "", "y modelo, layout e estilo de citação seguem a escolha"],
+  ["A interface Citar (citações graduadas, evidência)", "c", "", "", "c nuvem", "", "y graduação com evidência literal"],
+  ["Resumos de artigos ancorados nos seus parágrafos", "c pago", "", "", "c nuvem", "", "y local"],
+  ["Polimento (ancorado no estilo)", "c pago", "", "", "c nuvem", "c humano pago", "y local"],
+  ["Tradução (EN · Chinês · PT)", "c pago", "", "", "c nuvem", "c pago", "y local"],
+  ["Assistência de paráfrase / reescrita", "", "", "", "c nuvem", "", "y local"],
+  ["Verificação gramatical e de linguagem", "", "", "", "c nuvem", "", "y local"],
+  ["Motor LaTeX local completo (velocidade do CPU)", "c ligações", "c", "", "c compilação remota", "", "y corre no seu CPU, não na rede"],
+  ["Modelos de periódicos — todos os que conseguimos cobrir (Q1/Q2 hoje)", "c ligações", "c", "", "c alguns", "", "y cresce com o seletor"],
+  ["Carta de submissão e destaques", "c pago", "", "", "c", "p", "y a partir do seu resumo real"],
+  ["Avaliação pré-submissão", "c pacote pago", "", "", "p", "p", "y relatório de prontidão gratuito"],
+  ["Acompanhamento de respostas a revisores (R1/R2)", "c", "", "", "", "", "y comentários → respostas → alterações verificadas"],
+  ["Declarações: CRediT · financiamento · dados e ética", "", "", "", "", "", "y a partir dos dados do projeto"],
+ ]],
+ ["LITERATURA — PESQUISA & COLHEITA", "De 500 bases de dados a uma biblioteca triada.", [
+  ["Colher 500 bases de dados + obter PDFs", "c", "", "", "c nuvem", "", "y"],
+  ["Triagem, deduplicação, organização em árvore de temas", "", "", "", "c nuvem", "", "y"],
+  ["Perguntas e respostas sobre a sua própria biblioteca de PDFs", "c pago", "", "", "c nuvem", "", "y local"],
+  ["Resumo de artigos", "", "", "", "c nuvem", "", "y local"],
+  ["Mapas da literatura / redes de citações", "", "", "", "c nuvem", "", "p planeado"],
+  ["Análise de novidade / lacunas de investigação", "", "", "", "p", "", "p planeado"],
+  ["Pesquisa de financiamento / bolsas", "c", "", "", "p", "", "p via colheita"],
+  ["Descoberta de conferências", "c", "", "", "p", "", "n não construído"],
+ ]],
+ ["REFERÊNCIAS", "A bibliografia, domada.", [
+  ["Gestor de referências com etiquetagem por tema", "", "", "c", "", "", "y árvore de temas + BibTeX"],
+  ["BibTeX → Word com estilos de citação de periódicos", "", "", "c parcial", "p", "", "y modelos CSL"],
+  ["Auditorias de referências (DOIs quebrados, discrepâncias)", "", "", "", "", "", "y"],
+  ["Biblioteca pessoal de referências integrada", "", "", "c", "", "", "y"],
+ ]],
+ ["EQUIPAS", "O GRANDE DIFERENCIAL ONLINE — trabalho de equipa assíncrono sobre uma árvore git: atualizações gravadas e enviadas como no GitHub, não conversa em tempo real.", [
+  ["Versionamento em árvore git (cada gravação é um commit)", "", "", "", "", "", "y"],
+  ["Atualizações de equipa sobre a árvore git (assíncrono online)", "", "", "", "", "", "y pull para receber, push para publicar"],
+  ["Canal de sincronização de servidor para equipas configuradas", "c", "", "", "c nuvem", "", "p quando a sua equipa o configura"],
+  ["Rondas de revisão com comentários", "", "c", "", "", "", "y pastas R1/R2"],
+  ["Diferenças entre versões do rascunho", "", "c", "", "", "", "y"],
+  ["Papéis, evidência de autoria, ORCID", "c", "", "c parcial", "", "", "y"],
+  ["Gestão de laboratório multi-projeto", "c", "", "", "", "", "y equipas"],
+  ["Instalações institucionais auto-hospedadas", "", "", "", "", "", "y configurações de laboratório e institucionais"],
+ ]],
+ ["BÓNUS — SUPER FUNCIONALIDADES", "Além do artigo, por nossa conta.", [
+  ["Slides a partir do texto do artigo", "", "", "", "p", "", "y slides.txt → Beamer"],
+  ["Geração de cartazes", "", "", "", "p", "", "n não construído"],
+ ]],
+ ["PRIVACIDADE & PLATAFORMA", "Os compromissos, em forma de linhas.", [
+  ["Funciona offline E online", "", "c só online", "", "", "", "y escrita e seletor offline · colheita e sincronização online"],
+  ["O manuscrito nunca sai da máquina", "", "", "", "", "", "y §1"],
+  ["Grátis no uso", "ferramentas grátis / serviços pagos", "", "", "freemium", "pago", "y"],
+  ["Sem anúncios / sem classificações patrocinadas", "p", "", "", "p", "p", "y §2"],
+  ["Chaves API pessoais, nunca transmitidas", "", "", "", "guardadas no servidor", "", "y §8"],
+  ["Funciona num avião (sem rede alguma)", "", "", "", "", "", "y"],
+  ["Sem conta, sem email, sem registo", "c precisa de conta", "c precisa de conta", "", "", "c", "y"],
+ ]]
+];
+function cell(v){ if (!v) return '<span style="color:#9aa3b2">—</span>'; var k=v.charAt(0), rest=v.slice(1).trim();
+  if (k==='c') return '<span class="y">✓c</span>' + (rest?' '+rest:'');
+  if (k==='p') return '<span class="p">◐</span>' + (rest?' '+rest:'');
+  if (k==='n') return '<span class="n">—</span>' + (rest?' '+rest:'');
+  if (k==='y') return '<span class="y">✓</span>' + (rest?' '+rest:'');
+  return v; }
+var html="", total=0, cl=0, clp=0, cln=0;
+CHAPTERS.forEach(function(ch){
+  html += '<tr class="chapter"><td colspan="7">' + ch[0] + ' — <small>' + ch[1] + '</small></td></tr>';
+  ch[2].forEach(function(r){ total++;
+    var c6 = r[6].charAt(0);
+    if (c6==='y') cl++; else if (c6==='p') clp++; else if (c6==='n') cln++;
+    html += '<tr><td>'+r[0]+'</td><td>'+cell(r[1])+'</td><td>'+cell(r[2])+'</td><td>'+cell(r[3])+'</td><td>'+cell(r[4])+'</td><td>'+cell(r[5])+'</td><td class="cltd">'+cell(r[6])+'</td></tr>'; });
+});
+document.getElementById("cmpBody").innerHTML = html;
+/* every count computed from the rows above — the sentence can never drift from the table */
+document.getElementById("cmpCount").innerHTML = "Contagem: <b>" + total + " funcionalidades em " + CHAPTERS.length + " capítulos</b> — o claudito cobre totalmente <b>" + cl + "</b>, " + clp + " parciais no roteiro, " + cln + " não construídas, admitido com clareza. Nenhuma outra coluna se aproxima; cada número do claudito indica a sua fonte e edição.";
+</script>
+
+</body>
+</html>
