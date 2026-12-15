@@ -42,6 +42,7 @@ tr.chapter td small{display:block;font-weight:400;color:#c8d4e4;font-size:11.5px
 .explainer a{color:var(--blue)}
 footer{background:var(--navy);color:#93a1b5;padding:32px 0 44px;font-size:13.5px}
 footer a{color:#cfe3ff;text-decoration:none}
+h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 @media(max-width:800px){table.cmp{font-size:11px}table.cmp th,table.cmp td{padding:5px 6px}}
 </style>
 </head>
@@ -71,6 +72,68 @@ footer a{color:#cfe3ff;text-decoration:none}
   <div class="explainer" style="margin-top:10px"><b>Not columns — obstacles.</b> The similarity incumbents (Turnitin / iThenticate) keep your unpublished manuscript inside a commercial database. The licensed matchers (Clarivate, Scopus) sit behind institutional logins. The paid warning-list services (Cabell's) charge for protection. We don't list them as competitors because a cage is not a competitor — but on every one of those rows their cell would be dark, and claudito's is green.</div>
   <p class="lede" id="cmpCount" style="margin-top:14px"></p>
 </div></section>
+
+
+<section id="endnote"><div class="wrap">
+  <p class="kick">deep dive · endnote</p>
+  <h2>EndNote, feature by feature</h2>
+  <p class="lede">EndNote manages references well. Claudito is in a different league where it counts: it reads the full PDF against your real manuscript paragraphs, grades the evidence locally, and builds the whole paper — LaTeX, Word and PDF. <b>Where EndNote wins, we say so plainly:</b> a point-and-click library GUI, one-click Word injection (next on our roadmap), an iPad app, and nothing to install.</p>
+  <table class="cmp" id="endnoteTable">
+    <thead><tr><th style="width:28%">EndNote feature</th><th style="width:44%">Claudito equivalent</th><th style="width:28%">Verdict</th></tr></thead>
+    <tbody>
+      <tr><td>Reference library (store &amp; organise citations)</td><td>Git-based local library in plain folders</td><td class="p">◐ No GUI database — EndNote easier</td></tr>
+      <tr><td>PDF attachment + annotation</td><td>Local PDF storage + local notes</td><td class="y">✓</td></tr>
+      <tr><td>Online database search (PubMed, WoS, catalogs)</td><td>Harvest across 500+ APIs (Crossref, OpenAlex, OA sources)</td><td class="y">✓</td></tr>
+      <tr><td>Import (RIS / BibTeX / PDF drop) + deduplication</td><td>Automatic import + dedup — plain <code>o</code> adopts loose PDFs</td><td class="y">✓</td></tr>
+      <tr><td>Cite While You Write (Word / LibreOffice plugin)</td><td>Not built yet — direct .docx injection is next on the roadmap</td><td class="n">— The gap</td></tr>
+      <tr><td>Auto-format bibliography (7,000+ styles)</td><td>19 bundled CSL styles + full-manuscript LaTeX, Word &amp; PDF builds</td><td class="y">✓ Whole paper, not just the reference list</td></tr>
+      <tr><td>Cloud sync across devices</td><td>Git versioning + optional team DB channel (local-first, no telemetry)</td><td class="p">◐ Auditable, not cloudy</td></tr>
+      <tr><td>Shared libraries / team collaboration</td><td>Git repos = shareable, reproducible pipelines</td><td class="y">✓</td></tr>
+      <tr><td>PDF metadata retrieval</td><td>Local LLM screening + verbatim-evidence grading against your paragraphs</td><td class="y">✓ Reads the content, not just metadata</td></tr>
+      <tr><td>Manuscript matcher (journal suggestions)</td><td>Free local chooser: JCR + CAS partitions, DOAJ APC, your own citations &amp; rejections</td><td class="y">✓ No subscription (EndNote's matcher is paid)</td></tr>
+      <tr><td>Mobile app</td><td>No mobile app (EndNote offers an iPad app)</td><td class="n">—</td></tr>
+      <tr><td>Footnotes / endnote styles</td><td>LaTeX footnotes</td><td class="y">✓</td></tr>
+      <tr><td>Web companion (EndNote Online)</td><td>No hosted web app (Writer demo runs in the browser)</td><td class="n">—</td></tr>
+      <tr><td>Paid licence / institutional subscription</td><td>100% free, proprietary source</td><td class="y">✓</td></tr>
+      <tr><td>Works offline</td><td>Fully offline writing, grading &amp; journal chooser (Ollama)</td><td class="y">✓</td></tr>
+    </tbody>
+  </table>
+  <p class="lede" id="endnoteScore" style="margin-top:12px"></p>
+
+  <p class="kick" style="margin-top:36px">the competitive landscape</p>
+  <h2>Three tribes — and the empty fourth cell</h2>
+  <p class="lede">Every alternative sits in one tribe. Claudito is the only free tool combining <b>CLI automation + local LLM + full-paper LaTeX/Word/PDF output</b>. <b>Free is not the feature. The pipeline is.</b></p>
+  <h3>Tribe A — Reference managers (EndNote's family)</h3>
+  <table class="cmp">
+    <thead><tr><th>App</th><th>Maker</th><th>Cost</th><th>vs Claudito</th></tr></thead>
+    <tbody>
+      <tr><td>Zotero</td><td>Open-source community</td><td>Free</td><td>The one to study: browser capture + plugins. Still a manager, not a reader/formatter</td></tr>
+      <tr><td>Mendeley</td><td>Elsevier</td><td>Freemium</td><td>PDF organiser + Word plugin; now pushing Elsevier's AI</td></tr>
+      <tr><td>Citavi</td><td>Swiss</td><td>Paid</td><td>Knowledge organiser, Windows-centric</td></tr>
+      <tr><td>RefWorks</td><td>ProQuest</td><td>Institutional</td><td>Web-based, dated</td></tr>
+      <tr><td>Paperpile</td><td>Paperpile</td><td>Subscription</td><td>Google Docs-oriented</td></tr>
+      <tr><td>JabRef</td><td>Open-source community</td><td>Free</td><td>BibTeX purist</td></tr>
+    </tbody>
+  </table>
+  <h3>Tribe B — AI reading assistants (screening competitors)</h3>
+  <table class="cmp">
+    <thead><tr><th>App</th><th>What it does</th><th>vs Claudito</th></tr></thead>
+    <tbody>
+      <tr><td>NotebookLM (Google)</td><td>Upload PDFs, AI summarizes and answers</td><td>Cloud-only, closed, no automation, no LaTeX</td></tr>
+      <tr><td>SciSpace</td><td>AI paper reading + explanation</td><td>Freemium, cloud</td></tr>
+      <tr><td>Elicit / Consensus</td><td>Query → find and summarize papers</td><td>Cloud, per-paper, not automatable pipelines</td></tr>
+      <tr><td>Rayyan</td><td>Systematic-review screening</td><td>Closest to the screening idea, but GUI-only and cloud</td></tr>
+    </tbody>
+  </table>
+  <div class="explainer" style="margin-top:16px"><b>Tribe C — what nobody else does:</b> CLI automation + local LLM + full-paper LaTeX, Word and PDF builds in one free tool. Word's missing piece is one-click .docx injection; until then, Write already exports real .docx and .tex from the same master text.</div>
+</div></section>
+<script>
+(function(){
+  var rows = document.querySelectorAll("#endnoteTable tbody tr"), y = 0, p = 0, n = 0;
+  rows.forEach(function(r){ var c = r.cells[2].className; if (c === "y") y++; else if (c === "p") p++; else n++; });
+  document.getElementById("endnoteScore").innerHTML = "Score: <b>" + y + " ✓ · " + p + " ◐ · " + n + " —</b> across " + rows.length + " EndNote features. Two of the three gaps (Word injection, mobile) are buildable and on the roadmap.";
+})();
+</script>
 
 <footer><div class="wrap">claudito — 100% free · proprietary source · sources: JCR 2025 · CAS 2025-03 (final edition) · SCImago 2025 · DOAJ, checked 2026-12-08 · <a href="ethics.html">the Manifesto</a> · <a href="index.html">home</a></div></footer>
 
