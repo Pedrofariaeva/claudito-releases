@@ -62,8 +62,8 @@ h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 
 <section><div class="wrap">
   <p class="kick">claudito vs the services you rent</p>
-  <h2>54 capabilities, by chapter</h2>
-  <p style="margin:0 0 12px;font-size:14px"><a href="#endnote" style="color:var(--blue);font-weight:600">↓ Jump to: EndNote, feature by feature + the three competitor tribes &amp; gaps</a></p>
+  <h2><span id="capTotalTop">59</span> capabilities, by chapter</h2>
+  <p style="margin:0 0 12px;font-size:14px"><a href="#landscape" style="color:var(--blue);font-weight:600">↓ Jump to: EndNote, feature by feature + the three competitor tribes &amp; gaps</a></p>
   <p class="lede">The real competitive set — the tools researchers actually open every day — one chapter at a time. ✓ = has it, paper-aware · ✓c = cloud/paid/blind · ◐ = partial · — = none. The last column is deliberately detached: bigger, greener, and the only one without gaps. <b>And two rows honestly go to the humans:</b> final native-language polish (Editage · Enago) and drawn figures &amp; posters — our own charter, point 7, makes us say so.</p>
   <table class="cmp">
     <thead><tr><th>Capability</th><th>LetPub</th><th>Overleaf</th><th>Zotero · EndNote</th><th>SciSpace · Elicit · ChatGPT</th><th>Editage · Enago</th><th class="clth">Claudito</th></tr></thead>
@@ -75,81 +75,27 @@ h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 </div></section>
 
 
-<section id="endnote"><div class="wrap">
-  <p class="kick">deep dive · endnote</p>
-  <h2>EndNote, feature by feature</h2>
-  <p class="lede">EndNote manages references well. Claudito is in a different league where it counts: it reads the full PDF against your real manuscript paragraphs, grades the evidence locally, and builds the whole paper — LaTeX, Word and PDF. <b>Where EndNote wins, we say so plainly:</b> a point-and-click library GUI, one-click Word injection (next on our roadmap), an iPad app, and nothing to install.</p>
-  <table class="cmp" id="endnoteTable">
-    <thead><tr><th style="width:28%">EndNote feature</th><th style="width:44%">Claudito equivalent</th><th style="width:28%">Verdict</th></tr></thead>
+<section id="landscape"><div class="wrap">
+  <p class="kick">the competitive landscape · three tribes</p>
+  <h2>Competitor directory — strengths, limits, and where claudito wins</h2>
+  <p class="lede">Every tool sits in one tribe. Claudito is the only free tool combining <b>CLI automation + local LLM + full-paper LaTeX/Word/PDF output</b>. The five rows where competitors beat claudito are merged into the matrix above (REFERENCES, LITERATURE, PRIVACY &amp; PLATFORM). <b>Free is not the feature. The pipeline is.</b></p>
+  <table class="cmp" id="landscapeTable">
+    <thead><tr><th style="width:16%">Tool</th><th>Tribe</th><th>Cost</th><th>Strength / where it beats claudito</th><th class="clth">Where claudito wins</th></tr></thead>
     <tbody>
-      <tr><td>Reference library (store &amp; organise citations)</td><td>Git-based local library in plain folders</td><td class="p">◐ No GUI database — EndNote easier</td></tr>
-      <tr><td>PDF attachment + annotation</td><td>Local PDF storage + local notes</td><td class="y">✓</td></tr>
-      <tr><td>Online database search (PubMed, WoS, catalogs)</td><td>Harvest across 500+ APIs (Crossref, OpenAlex, OA sources)</td><td class="y">✓</td></tr>
-      <tr><td>Import (RIS / BibTeX / PDF drop) + deduplication</td><td>Automatic import + dedup — plain <code>o</code> adopts loose PDFs</td><td class="y">✓</td></tr>
-      <tr><td>Cite While You Write (Word / LibreOffice plugin)</td><td>Not built yet — direct .docx injection is next on the roadmap</td><td class="n">— The gap</td></tr>
-      <tr><td>Auto-format bibliography (7,000+ styles)</td><td>19 bundled CSL styles + full-manuscript LaTeX, Word &amp; PDF builds</td><td class="y">✓ Whole paper, not just the reference list</td></tr>
-      <tr><td>Cloud sync across devices</td><td>Git versioning + optional team DB channel (local-first, no telemetry)</td><td class="p">◐ Auditable, not cloudy</td></tr>
-      <tr><td>Shared libraries / team collaboration</td><td>Git repos = shareable, reproducible pipelines</td><td class="y">✓</td></tr>
-      <tr><td>PDF metadata retrieval</td><td>Local LLM screening + verbatim-evidence grading against your paragraphs</td><td class="y">✓ Reads the content, not just metadata</td></tr>
-      <tr><td>Manuscript matcher (journal suggestions)</td><td>Free local chooser: JCR + CAS partitions, DOAJ APC, your own citations &amp; rejections</td><td class="y">✓ No subscription (EndNote's matcher is paid)</td></tr>
-      <tr><td>Mobile app</td><td>No mobile app (EndNote offers an iPad app)</td><td class="n">—</td></tr>
-      <tr><td>Footnotes / endnote styles</td><td>LaTeX footnotes</td><td class="y">✓</td></tr>
-      <tr><td>Web companion (EndNote Online)</td><td>No hosted web app (Writer demo runs in the browser)</td><td class="n">—</td></tr>
-      <tr><td>Paid licence / institutional subscription</td><td>100% free, proprietary source</td><td class="y">✓</td></tr>
-      <tr><td>Works offline</td><td>Fully offline writing, grading &amp; journal chooser (Ollama)</td><td class="y">✓</td></tr>
+      <tr><td>EndNote (Clarivate)</td><td>Reference manager</td><td>Paid licence</td><td>Mature Word plugin, iPad app, 7,000+ styles, paid Manuscript Matcher</td><td class="cltd">Free, offline, full-PDF paragraph grading + whole-paper builds</td></tr>
+      <tr><td>Zotero</td><td>Reference manager</td><td>Free</td><td>One-click browser capture, plugins, Word/Google Docs integration</td><td class="cltd">Reads and grades full PDFs against your paragraphs; builds the paper</td></tr>
+      <tr><td>Mendeley</td><td>Reference manager</td><td>Freemium</td><td>PDF organiser, Word plugin, Elsevier AI push</td><td class="cltd">Local-first, no cloud lock-in, full writing + journal chooser</td></tr>
+      <tr><td>Citavi</td><td>Reference manager</td><td>Paid</td><td>Knowledge organiser, Word plugin, PDF annotation</td><td class="cltd">Cross-platform CLI + Writer, local AI, reproducible git pipelines</td></tr>
+      <tr><td>RefWorks</td><td>Reference manager</td><td>Institutional</td><td>Web-based shared libraries</td><td class="cltd">Local speed, offline AI, modern manuscript builds</td></tr>
+      <tr><td>Paperpile</td><td>Reference manager</td><td>Subscription</td><td>Google Docs integration, browser capture</td><td class="cltd">Free, offline, LaTeX + Word + PDF from one master text</td></tr>
+      <tr><td>JabRef</td><td>Reference manager</td><td>Free</td><td>Pure BibTeX editing and cleanup</td><td class="cltd">Harvest, screening, grading, writing and builds in one pipeline</td></tr>
+      <tr><td>NotebookLM (Google)</td><td>AI reader</td><td>Free (cloud)</td><td>Instant browser upload, zero install, source-grounded Q&A</td><td class="cltd">No cloud upload, automatable CLI pipeline, local privacy, LaTeX output</td></tr>
+      <tr><td>SciSpace</td><td>AI reader</td><td>Freemium</td><td>Polished in-browser paper explanation</td><td class="cltd">Free offline full-PDF paragraph grading, no per-paper cloud rent</td></tr>
+      <tr><td>Elicit · Consensus</td><td>AI search / synthesis</td><td>Freemium / paid</td><td>Fast cross-paper synthesis tables in the cloud</td><td class="cltd">Reproducible local harvest + screening + manuscript pipeline</td></tr>
+      <tr><td>Rayyan</td><td>Systematic-review screening</td><td>Freemium / paid</td><td>Blind dual-reviewer GUI + Cohen's kappa</td><td class="cltd">Free local screening wired directly into paragraphs and Write</td></tr>
     </tbody>
   </table>
-  <p class="lede" id="endnoteScore" style="margin-top:12px"></p>
-
-  <p class="kick" style="margin-top:36px">the competitive landscape</p>
-  <h2>Three tribes — and the empty fourth cell</h2>
-  <p class="lede">Every alternative sits in one tribe. Claudito is the only free tool combining <b>CLI automation + local LLM + full-paper LaTeX/Word/PDF output</b>. <b>Free is not the feature. The pipeline is.</b></p>
-  <h3>Tribe A — Reference managers (EndNote's family)</h3>
-  <table class="cmp">
-    <thead><tr><th>App</th><th>Maker</th><th>Cost</th><th>vs Claudito</th></tr></thead>
-    <tbody>
-      <tr><td>Zotero</td><td>Open-source community</td><td>Free</td><td>The one to study: browser capture + plugins. Still a manager, not a reader/formatter</td></tr>
-      <tr><td>Mendeley</td><td>Elsevier</td><td>Freemium</td><td>PDF organiser + Word plugin; now pushing Elsevier's AI</td></tr>
-      <tr><td>Citavi</td><td>Swiss</td><td>Paid</td><td>Knowledge organiser, Windows-centric</td></tr>
-      <tr><td>RefWorks</td><td>ProQuest</td><td>Institutional</td><td>Web-based, dated</td></tr>
-      <tr><td>Paperpile</td><td>Paperpile</td><td>Subscription</td><td>Google Docs-oriented</td></tr>
-      <tr><td>JabRef</td><td>Open-source community</td><td>Free</td><td>BibTeX purist</td></tr>
-    </tbody>
-  </table>
-  <h3>Tribe B — AI reading assistants (screening competitors)</h3>
-  <table class="cmp">
-    <thead><tr><th>App</th><th>What it does</th><th>vs Claudito</th></tr></thead>
-    <tbody>
-      <tr><td>NotebookLM (Google)</td><td>Upload PDFs, AI summarizes and answers</td><td>Cloud-only, closed, no automation, no LaTeX</td></tr>
-      <tr><td>SciSpace</td><td>AI paper reading + explanation</td><td>Freemium, cloud</td></tr>
-      <tr><td>Elicit / Consensus</td><td>Query → find and summarize papers</td><td>Cloud, per-paper, not automatable pipelines</td></tr>
-      <tr><td>Rayyan</td><td>Systematic-review screening</td><td>Closest to the screening idea, but GUI-only and cloud</td></tr>
-    </tbody>
-  </table>
-  <div class="explainer" style="margin-top:16px"><b>Tribe C — what nobody else does:</b> CLI automation + local LLM + full-paper LaTeX, Word and PDF builds in one free tool. Word's missing piece is one-click .docx injection; until then, Write already exports real .docx and .tex from the same master text.</div>
-  <div id="competitorAdvantages" style="margin-top:28px">
-    <p class="kick">honest gaps · what competitors have that claudito does not</p>
-    <h2>Where competitors beat claudito today</h2>
-    <p class="lede">No hidden fine print. If another tool has a capability claudito lacks, it is listed here and counted as a gap — several of these are roadmap items, not excuses.</p>
-    <table class="cmp">
-      <thead><tr><th>Capability competitors have</th><th>Who has it</th><th>Claudito today</th></tr></thead>
-      <tbody>
-        <tr><td>One-click browser-extension capture (save citation + PDF from any webpage)</td><td>Zotero, Mendeley, Paperpile</td><td class="n">— Not built; harvest runs from CLI/APIs instead</td></tr>
-        <tr><td>Live Word / LibreOffice / Google Docs Cite-While-You-Write sidebar</td><td>EndNote, Zotero, Mendeley, Citavi</td><td class="n">— Roadmap: direct .docx injection is next; today Write exports .docx/.tex</td></tr>
-        <tr><td>Built-in visual PDF highlighter &amp; annotation GUI</td><td>Zotero, Mendeley, Citavi</td><td class="n">— Not built; claudito stores local PDFs + plain-text notes</td></tr>
-        <tr><td>Zero-install use from any browser on any computer</td><td>Overleaf, NotebookLM, SciSpace, Rayyan</td><td class="n">— Requires a local install (that is what keeps data on your machine)</td></tr>
-        <tr><td>Blind dual-reviewer systematic-review GUI + Cohen's kappa</td><td>Rayyan</td><td class="n">— Not built; validation protocol exists, GUI dual-review does not</td></tr>
-      </tbody>
-    </table>
-  </div>
 </div></section>
-<script>
-(function(){
-  var rows = document.querySelectorAll("#endnoteTable tbody tr"), y = 0, p = 0, n = 0;
-  rows.forEach(function(r){ var c = r.cells[2].className; if (c === "y") y++; else if (c === "p") p++; else n++; });
-  document.getElementById("endnoteScore").innerHTML = "Score: <b>" + y + " ✓ · " + p + " ◐ · " + n + " —</b> across " + rows.length + " EndNote features. Two of the three gaps (Word injection, mobile) are buildable and on the roadmap.";
-})();
-</script>
 
 <footer><div class="wrap">claudito — 100% free · proprietary source · sources: JCR 2025 · CAS 2025-03 (final edition) · SCImago 2025 · DOAJ, checked 2026-12-08 · <a href="ethics.html">the Manifesto</a> · <a href="index.html">home</a></div></footer>
 
@@ -163,7 +109,7 @@ var CHAPTERS = [
   ["Journal warning lists + Clarivate On-Hold", "p", "", "", "", "", "y free"],
   ["Review speed / acceptance", "c community", "", "", "p", "", "y self-feeding"],
   ["APC truth per journal", "p flag only", "", "", "", "", "y DOAJ-verified"],
-  ["Recommendation that reads your full paper", "c title/abstract", "", "", "c cloud", "p", "y online or offline — fit, your citations, your rejections"],
+  ["Recommendation that reads your full paper", "c title/abstract", "", "c EndNote paid matcher", "c cloud", "p", "y online or offline — fit, your citations, your rejections"],
   ["Your-citation lens", "", "", "", "", "", "y"],
   ["Per-paper rejection blacklist", "", "", "", "", "", "y"],
   ["Scope match with evidence", "", "", "", "p opaque", "", "y verbatim"],
@@ -194,12 +140,16 @@ var CHAPTERS = [
   ["Novelty / research-gap scan", "", "", "", "p", "", "p planned"],
   ["Funding / grant search", "c", "", "", "p", "", "p via harvest"],
   ["Conference discovery", "c", "", "", "p", "", "n not built"],
+  ["Blind dual-reviewer systematic-review GUI + kappa", "", "", "", "y Rayyan", "", "n validation protocol only"],
  ]],
  ["REFERENCES", "The bibliography, tamed.", [
   ["Reference manager with subject tagging", "", "", "c", "", "", "y subject-tree + BibTeX"],
-  ["BibTeX → Word with journal citation styles", "", "", "c partial", "p", "", "y CSL templates"],
+  ["BibTeX → Word with journal citation styles", "", "", "c 7,000+ styles", "p", "", "y 19 CSL + full-paper LaTeX/Word/PDF"],
   ["Reference audits (broken DOIs, mismatches)", "", "", "", "", "", "y"],
   ["Personal reference library built in", "", "", "c", "", "", "y"],
+  ["One-click browser-extension capture (web page → citation + PDF)", "", "", "y Zotero / Mendeley / Paperpile", "", "", "n not built — CLI/API harvest"],
+  ["Live Word / Google Docs Cite-While-You-Write plugin", "", "", "y EndNote / Zotero / Mendeley / Citavi", "", "", "n roadmap — exports .docx/.tex today"],
+  ["Built-in visual PDF highlighter & annotation GUI", "", "", "y Zotero / Mendeley / Citavi", "", "", "n local PDFs + text notes only"],
  ]],
  ["TEAMS", "THE ONLINE POWER FEATURE — asynchronous teamwork over a git tree: updates saved and pushed like GitHub, not real-time chat.", [
   ["Git-tree versioning (every save is a commit)", "", "", "", "", "", "y"],
@@ -221,7 +171,8 @@ var CHAPTERS = [
   ["Free at point of use", "tools free / services paid", "", "", "freemium", "paid", "y"],
   ["No ads / no sponsored rankings", "p", "", "", "p", "p", "y §2"],
   ["API keys personal, never transmitted", "", "", "", "server-held", "", "y §8"],
-  ["Works on a plane (no network at all)", "", "", "", "", "", "y"],
+  ["Works on a plane (no network at all)", "", "", "y desktop", "", "", "y"],
+  ["Zero-install use from any browser", "c", "y", "c EndNote Online", "y", "", "n local install keeps data on your machine"],
   ["No account, no email, no sign-up", "c needs account", "c needs account", "", "", "c", "y"],
  ]]
 ];
@@ -241,6 +192,7 @@ CHAPTERS.forEach(function(ch){
 });
 document.getElementById("cmpBody").innerHTML = html;
 /* every count computed from the rows above — the sentence can never drift from the table */
+document.getElementById("capTotalTop").textContent = total;
 document.getElementById("cmpCount").innerHTML = "Counts: <b>" + total + " capabilities in " + CHAPTERS.length + " chapters</b> — claudito fully covers <b>" + cl + "</b>, " + clp + " partial by roadmap, " + cln + " not built, admitted plainly. No other column comes close; every claudito number names its source and edition.";
 </script>
 

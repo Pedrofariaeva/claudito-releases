@@ -62,8 +62,8 @@ h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 
 <section><div class="wrap">
   <p class="kick">claudito 对比您租用的服务</p>
-  <h2>54 项功能，按章节划分</h2>
-  <p style="margin:0 0 12px;font-size:14px"><a href="#endnote" style="color:var(--blue);font-weight:600">↓ 直接跳到：EndNote 逐项功能对比 + 三大竞品阵营与缺口</a></p>
+  <h2><span id="capTotalTop">59</span> 项功能，按章节划分</h2>
+  <p style="margin:0 0 12px;font-size:14px"><a href="#landscape" style="color:var(--blue);font-weight:600">↓ 直接跳到：EndNote 逐项功能对比 + 三大竞品阵营与缺口</a></p>
   <p class="lede">真实的竞争集合——研究者每天实际打开的工具——逐章呈现。✓ = 具备，且理解论文上下文 · ✓c = 云端/付费/脱离论文 · ◐ = 部分支持 · — = 没有。最后一列特意独立突出：更全面、更醒目，也是唯一没有空缺的列。<b>有两行我们诚实地判给人类：</b>母语终稿润色（Editage · Enago）以及绘制图表与海报——我们自己的宣言第 7 条要求我们如实说明。</p>
   <table class="cmp">
     <thead><tr><th>功能</th><th>LetPub</th><th>Overleaf</th><th>Zotero · EndNote</th><th>SciSpace · Elicit · ChatGPT</th><th>Editage · Enago</th><th class="clth">Claudito</th></tr></thead>
@@ -75,81 +75,27 @@ h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 </div></section>
 
 
-<section id="endnote"><div class="wrap">
-  <p class="kick">深度对比 · EndNote</p>
-  <h2>EndNote 逐项功能对比</h2>
-  <p class="lede">EndNote 擅长管理参考文献。而在关键环节，Claudito 属于另一个层级：它针对您手稿的真实段落阅读整篇 PDF、在本地评估证据等级，并构建整篇论文——LaTeX、Word 和 PDF。<b>EndNote 更强的地方，我们如实说明：</b>点选式文献库界面、Word 一键插入（即将推出）、iPad 应用，以及免安装使用。</p>
-  <table class="cmp" id="endnoteTable">
-    <thead><tr><th style="width:28%">EndNote 功能</th><th style="width:44%">Claudito 对应能力</th><th style="width:28%">评价</th></tr></thead>
+<section id="landscape"><div class="wrap">
+  <p class="kick">竞争格局 · 三大阵营</p>
+  <h2>竞品名录——优势、局限与 claudito 的胜出的地方</h2>
+  <p class="lede">每款工具都属于一个阵营。Claudito 是唯一将<b>命令行自动化 + 本地大模型 + 整篇 LaTeX/Word/PDF 输出</b>结合的免费工具。竞品胜出的五项能力已直接合并进上方矩阵（参考文献、文献、隐私与平台章节）。<b>免费不是卖点，流水线才是。</b></p>
+  <table class="cmp" id="landscapeTable">
+    <thead><tr><th style="width:16%">工具</th><th>阵营</th><th>费用</th><th>优势 / 胜过 claudito 之处</th><th class="clth">Claudito 的胜出之处</th></tr></thead>
     <tbody>
-      <tr><td>参考文献库（存储与整理引文）</td><td>基于 Git 的本地文献库，普通文件夹管理</td><td class="p">◐ 无图形数据库界面——EndNote 更易上手</td></tr>
-      <tr><td>PDF 附件与批注</td><td>本地 PDF 存储 + 本地笔记</td><td class="y">✓</td></tr>
-      <tr><td>在线数据库检索（PubMed、WoS、馆藏目录）</td><td>跨 500+ API 采集（Crossref、OpenAlex、开放获取来源）</td><td class="y">✓</td></tr>
-      <tr><td>导入（RIS / BibTeX / 拖入 PDF）与去重</td><td>自动导入与去重——运行 <code>o</code> 即可自动收纳散落 PDF</td><td class="y">✓</td></tr>
-      <tr><td>Word / LibreOffice 插件（边写边引）</td><td>尚未构建——直接写入 .docx 是路线图上的下一项</td><td class="n">— 当前缺口</td></tr>
-      <tr><td>自动格式化参考文献（7,000+ 种样式）</td><td>内置 19 种 CSL 样式 + 整篇论文 LaTeX、Word 与 PDF 构建</td><td class="y">✓ 构建整篇论文，而非仅排版参考文献列表</td></tr>
-      <tr><td>跨设备云同步</td><td>Git 版本管理 + 可选团队数据库通道（本地优先，无遥测）</td><td class="p">◐ 可审计，而非云端托管</td></tr>
-      <tr><td>共享文献库 / 团队协作</td><td>Git 仓库 = 可共享、可复现的研究流水线</td><td class="y">✓</td></tr>
-      <tr><td>PDF 元数据提取</td><td>本地大模型筛选 + 针对您段落的原文证据分级</td><td class="y">✓ 阅读全文内容，而非仅读取元数据</td></tr>
-      <tr><td>稿件匹配（期刊推荐）</td><td>免费本地选刊器：JCR + 中科院分区、DOAJ 版面费、您自己的引用与排除记录</td><td class="y">✓ 无需订阅（EndNote 匹配功能需付费）</td></tr>
-      <tr><td>移动端应用</td><td>暂无移动端应用（EndNote 提供 iPad 应用）</td><td class="n">—</td></tr>
-      <tr><td>脚注 / 尾注样式</td><td>LaTeX 脚注</td><td class="y">✓</td></tr>
-      <tr><td>网页版伴侣（EndNote Online）</td><td>无托管网页应用（Writer 演示可在浏览器中运行）</td><td class="n">—</td></tr>
-      <tr><td>付费许可 / 机构订阅</td><td>100% 免费，专有源代码</td><td class="y">✓</td></tr>
-      <tr><td>离线使用</td><td>写作、分级与选刊完全离线运行（Ollama）</td><td class="y">✓</td></tr>
+      <tr><td>EndNote (Clarivate)</td><td>文献管理器</td><td>付费许可</td><td>成熟的 Word 插件、iPad 应用、7,000+ 样式、付费稿件匹配</td><td class="cltd">免费、离线、全文段落证据分级 + 整篇论文构建</td></tr>
+      <tr><td>Zotero</td><td>文献管理器</td><td>免费</td><td>浏览器一键抓取、插件生态、Word/Google Docs 集成</td><td class="cltd">针对您的段落阅读并分级整篇 PDF；直接构建论文</td></tr>
+      <tr><td>Mendeley</td><td>文献管理器</td><td>免费增值</td><td>PDF 整理器、Word 插件、Elsevier AI</td><td class="cltd">本地优先、无云端绑定、完整写作 + 选刊器</td></tr>
+      <tr><td>Citavi</td><td>文献管理器</td><td>付费</td><td>知识管理器、Word 插件、PDF 批注</td><td class="cltd">跨平台命令行 + Writer、本地 AI、可复现 Git 流水线</td></tr>
+      <tr><td>RefWorks</td><td>文献管理器</td><td>机构订阅</td><td>网页版共享文献库</td><td class="cltd">本地速度、离线 AI、现代化稿件构建</td></tr>
+      <tr><td>Paperpile</td><td>文献管理器</td><td>订阅制</td><td>Google Docs 集成、浏览器抓取</td><td class="cltd">免费、离线，从同一主文档输出 LaTeX + Word + PDF</td></tr>
+      <tr><td>JabRef</td><td>文献管理器</td><td>免费</td><td>纯粹的 BibTeX 编辑与清理</td><td class="cltd">采集、筛选、分级、写作与构建一体化流水线</td></tr>
+      <tr><td>NotebookLM（谷歌）</td><td>AI 阅读器</td><td>免费（云端）</td><td>浏览器即时上传、免安装、基于来源的问答</td><td class="cltd">不上传云端、可自动化命令行流水线、本地隐私、LaTeX 输出</td></tr>
+      <tr><td>SciSpace</td><td>AI 阅读器</td><td>免费增值</td><td>浏览器内论文解释体验流畅</td><td class="cltd">免费离线全文段落分级，无需按篇云端付费</td></tr>
+      <tr><td>Elicit · Consensus</td><td>AI 检索 / 综合</td><td>免费增值 / 付费</td><td>云端跨论文综合表格速度快</td><td class="cltd">可复现的本地采集 + 筛选 + 论文写作流水线</td></tr>
+      <tr><td>Rayyan</td><td>系统综述筛选</td><td>免费增值 / 付费</td><td>双人盲审界面 + Cohen's kappa</td><td class="cltd">免费本地筛选直接接入段落与 Writer</td></tr>
     </tbody>
   </table>
-  <p class="lede" id="endnoteScore" style="margin-top:12px"></p>
-
-  <p class="kick" style="margin-top:36px">竞争格局</p>
-  <h2>三大阵营——以及空缺的第四格</h2>
-  <p class="lede">每种替代工具都属于其中一个阵营。Claudito 是唯一将<b>命令行自动化 + 本地大模型 + 整篇 LaTeX/Word/PDF 输出</b>结合于一体的免费工具。<b>免费不是卖点，流水线才是。</b></p>
-  <h3>阵营 A —— 文献管理器（EndNote 的同族）</h3>
-  <table class="cmp">
-    <thead><tr><th>应用</th><th>开发方</th><th>费用</th><th>对比 Claudito</th></tr></thead>
-    <tbody>
-      <tr><td>Zotero</td><td>开源社区</td><td>免费</td><td>最值得研究：浏览器抓取 + 插件生态。但仍是文献管理器，而非阅读与排版工具</td></tr>
-      <tr><td>Mendeley</td><td>Elsevier</td><td>免费增值</td><td>PDF 整理器 + Word 插件；正在主推 Elsevier 的 AI</td></tr>
-      <tr><td>Citavi</td><td>瑞士</td><td>付费</td><td>知识管理器，以 Windows 为中心</td></tr>
-      <tr><td>RefWorks</td><td>ProQuest</td><td>机构订阅</td><td>基于网页，界面老旧</td></tr>
-      <tr><td>Paperpile</td><td>Paperpile</td><td>订阅制</td><td>面向 Google Docs</td></tr>
-      <tr><td>JabRef</td><td>开源社区</td><td>免费</td><td>纯粹的 BibTeX 工具</td></tr>
-    </tbody>
-  </table>
-  <h3>阵营 B —— AI 阅读助手（筛选环节的竞争者）</h3>
-  <table class="cmp">
-    <thead><tr><th>应用</th><th>功能</th><th>对比 Claudito</th></tr></thead>
-    <tbody>
-      <tr><td>NotebookLM（谷歌）</td><td>上传 PDF，由 AI 总结与回答</td><td>仅限云端、闭源、无自动化、无 LaTeX</td></tr>
-      <tr><td>SciSpace</td><td>AI 论文阅读与解释</td><td>免费增值，云端运行</td></tr>
-      <tr><td>Elicit / Consensus</td><td>输入问题 → 查找并总结论文</td><td>云端、逐篇处理，无法组成自动化流水线</td></tr>
-      <tr><td>Rayyan</td><td>系统综述文献筛选</td><td>理念最接近筛选，但仅限图形界面且依赖云端</td></tr>
-    </tbody>
-  </table>
-  <div class="explainer" style="margin-top:16px"><b>阵营 C —— 尚无他人做到的事：</b>在一款免费工具中结合命令行自动化、本地大模型与整篇 LaTeX、Word、PDF 构建。Word 端尚缺一键写入 .docx；在此之前，Writer 已能从同一主文档导出真实的 .docx 与 .tex 文件。</div>
-  <div id="competitorAdvantages" style="margin-top:28px">
-    <p class="kick">坦诚的缺口 · 竞品具备而 claudito 尚不具备的能力</p>
-    <h2>目前竞品强于 claudito 的地方</h2>
-    <p class="lede">没有隐藏条款。只要其他工具具备 claudito 缺少的能力，就明确列在这里并计为缺口——其中多项已列入路线图，而不是借口。</p>
-    <table class="cmp">
-      <thead><tr><th>竞品具备的能力</th><th>代表工具</th><th>Claudito 现状</th></tr></thead>
-      <tbody>
-        <tr><td>浏览器扩展一键抓取（从任意网页保存引文 + PDF）</td><td>Zotero、Mendeley、Paperpile</td><td class="n">— 尚未构建；目前通过命令行/API 采集</td></tr>
-        <tr><td>Word / LibreOffice / Google Docs 实时边写边引侧边栏</td><td>EndNote、Zotero、Mendeley、Citavi</td><td class="n">— 路线图中：直接写入 .docx 是下一项；目前 Writer 导出 .docx/.tex</td></tr>
-        <tr><td>内置可视化 PDF 高亮与批注界面</td><td>Zotero、Mendeley、Citavi</td><td class="n">— 尚未构建；claudito 提供本地 PDF 存储 + 纯文本笔记</td></tr>
-        <tr><td>任意电脑浏览器免安装使用</td><td>Overleaf、NotebookLM、SciSpace、Rayyan</td><td class="n">— 需要本地安装（这正是数据留在您本机的原因）</td></tr>
-        <tr><td>双人盲审系统综述界面 + Cohen's kappa 一致性系数</td><td>Rayyan</td><td class="n">— 尚未构建；已有验证协议，但无双盲审图形界面</td></tr>
-      </tbody>
-    </table>
-  </div>
 </div></section>
-<script>
-(function(){
-  var rows = document.querySelectorAll("#endnoteTable tbody tr"), y = 0, p = 0, n = 0;
-  rows.forEach(function(r){ var c = r.cells[2].className; if (c === "y") y++; else if (c === "p") p++; else n++; });
-  document.getElementById("endnoteScore").innerHTML = "评分：<b>" + y + " ✓ · " + p + " ◐ · " + n + " —</b>（共 " + rows.length + " 项 EndNote 功能）。三个缺口中有两个（Word 写入、移动端）可以构建，已列入路线图。";
-})();
-</script>
 
 <footer><div class="wrap">claudito — 100% 免费 · 专有源代码 · 数据来源：JCR 2025 · 中科院分区 2025-03（最终版） · SCImago 2025 · DOAJ，核实于 2026-12-08 · <a href="ethics-zh.html">宣言</a> · <a href="index-zh.html">首页</a></div></footer>
 
@@ -163,7 +109,7 @@ var CHAPTERS = [
   ["期刊预警名单 + Clarivate On-Hold", "p", "", "", "", "", "y 免费"],
   ["审稿速度 / 录用情况", "c 社区", "", "", "p", "", "y 自我积累更新"],
   ["各刊 APC 真实费用", "p 仅作标记", "", "", "", "", "y 经 DOAJ 核实"],
-  ["阅读全文后给出推荐", "c 标题/摘要", "", "", "c 云端", "p", "y 在线或离线——契合度、您的引用、您的拒稿记录"],
+  ["阅读全文后给出推荐", "c 标题/摘要", "", "c EndNote 付费匹配", "c 云端", "p", "y 在线或离线——契合度、您的引用、您的拒稿记录"],
   ["您的引用视角", "", "", "", "", "", "y"],
   ["逐篇论文的拒稿黑名单", "", "", "", "", "", "y"],
   ["带证据的收稿范围匹配", "", "", "", "p 不透明", "", "y 原文逐字证据"],
@@ -194,12 +140,16 @@ var CHAPTERS = [
   ["新颖性 / 研究空白扫描", "", "", "", "p", "", "p 已规划"],
   ["基金 / 资助检索", "c", "", "", "p", "", "p 通过采集"],
   ["会议发现", "c", "", "", "p", "", "n 尚未构建"],
+  ["双人盲审系统综述界面 + kappa 一致性系数", "", "", "", "y Rayyan 平台", "", "n 仅有验证协议"],
  ]],
  ["参考文献", "驯服书目。", [
   ["带主题标签的参考文献管理器", "", "", "c", "", "", "y 主题树 + BibTeX"],
-  ["BibTeX → Word，带期刊引用格式", "", "", "c 部分", "p", "", "y CSL 模板"],
+  ["BibTeX → Word，带期刊引用格式", "", "", "c 7,000+ 种样式", "p", "", "y 19 种 CSL + 整篇 LaTeX/Word/PDF"],
   ["参考文献审计（失效 DOI、信息不符）", "", "", "", "", "", "y"],
   ["内置个人参考文献库", "", "", "c", "", "", "y"],
+  ["浏览器扩展一键抓取（网页 → 引文 + PDF）", "", "", "y Zotero / Mendeley / Paperpile 等", "", "", "n 尚未构建——通过命令行/API 采集"],
+  ["Word / Google Docs 实时边写边引插件", "", "", "y EndNote / Zotero / Mendeley / Citavi 插件", "", "", "n 路线图中——目前导出 .docx/.tex"],
+  ["内置可视化 PDF 高亮与批注界面", "", "", "y Zotero / Mendeley / Citavi 等", "", "", "n 仅本地 PDF + 纯文本笔记"],
  ]],
  ["团队", "在线核心功能——基于 git 树的异步团队协作：像 GitHub 一样保存并推送更新，而非实时聊天。", [
   ["git 树版本控制（每次保存都是一个 commit）", "", "", "", "", "", "y"],
@@ -221,7 +171,8 @@ var CHAPTERS = [
   ["使用时免费", "工具免费 / 服务付费", "", "", "freemium（基础免费）", "付费", "y"],
   ["无广告 / 无付费排名", "p", "", "", "p", "p", "y 第 2 条"],
   ["API 密钥归个人所有，绝不传输", "", "", "", "保存在服务器上", "", "y 第 8 条"],
-  ["在飞机上也能用（完全没有网络）", "", "", "", "", "", "y"],
+  ["在飞机上也能用（完全没有网络）", "", "", "y 桌面端", "", "", "y"],
+  ["任意浏览器免安装使用", "c", "y", "c EndNote 网页版", "y", "", "n 本地安装让数据留在您的机器上"],
   ["无需账号、无需邮箱、无需注册", "c 需要账号", "c 需要账号", "", "", "c", "y"],
  ]]
 ];
@@ -241,6 +192,7 @@ CHAPTERS.forEach(function(ch){
 });
 document.getElementById("cmpBody").innerHTML = html;
 /* every count computed from the rows above — the sentence can never drift from the table */
+document.getElementById("capTotalTop").textContent = total;
 document.getElementById("cmpCount").innerHTML = "统计：<b>" + total + " 项功能，分属 " + CHAPTERS.length + " 个章节</b>——claudito 完整覆盖 <b>" + cl + "</b> 项，" + clp + " 项按规划部分支持，" + cln + " 项尚未构建，如实相告。没有哪一列能与之接近；claudito 的每个数字都注明来源与版本。";
 </script>
 

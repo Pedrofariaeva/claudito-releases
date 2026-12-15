@@ -62,8 +62,8 @@ h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 
 <section><div class="wrap">
   <p class="kick">claudito vs os serviços que aluga</p>
-  <h2>54 funcionalidades, por capítulo</h2>
-  <p style="margin:0 0 12px;font-size:14px"><a href="#endnote" style="color:var(--blue);font-weight:600">↓ Ir para: EndNote, funcionalidade por funcionalidade + as três tribos e lacunas</a></p>
+  <h2><span id="capTotalTop">59</span> funcionalidades, por capítulo</h2>
+  <p style="margin:0 0 12px;font-size:14px"><a href="#landscape" style="color:var(--blue);font-weight:600">↓ Ir para: EndNote, funcionalidade por funcionalidade + as três tribos e lacunas</a></p>
   <p class="lede">O conjunto competitivo real — as ferramentas que os investigadores abrem todos os dias — um capítulo de cada vez. ✓ = tem, com o artigo em conta · ✓c = nuvem/pago/cego · ◐ = parcial · — = não tem. A última coluna está deliberadamente destacada: maior, mais verde e a única sem lacunas. <b>E duas linhas vão honestamente para os humanos:</b> o polimento final em língua nativa (Editage · Enago) e as figuras e cartazes desenhados — o nosso próprio manifesto, ponto 7, obriga-nos a dizê-lo.</p>
   <table class="cmp">
     <thead><tr><th>Funcionalidade</th><th>LetPub</th><th>Overleaf</th><th>Zotero · EndNote</th><th>SciSpace · Elicit · ChatGPT</th><th>Editage · Enago</th><th class="clth">Claudito</th></tr></thead>
@@ -75,81 +75,27 @@ h3{font-family:var(--serif);font-size:20px;margin:24px 0 8px;font-weight:600}
 </div></section>
 
 
-<section id="endnote"><div class="wrap">
-  <p class="kick">análise detalhada · endnote</p>
-  <h2>EndNote, funcionalidade por funcionalidade</h2>
-  <p class="lede">O EndNote gere referências muito bem. O Claudito está noutra liga onde mais importa: lê o PDF completo face aos parágrafos reais do seu manuscrito, classifica a evidência localmente e constrói o artigo inteiro — LaTeX, Word e PDF. <b>Onde o EndNote ganha, dizemo-lo com franqueza:</b> uma interface gráfica de biblioteca, inserção com um clique no Word (a seguir no roteiro), uma app para iPad e nada para instalar.</p>
-  <table class="cmp" id="endnoteTable">
-    <thead><tr><th style="width:28%">Funcionalidade do EndNote</th><th style="width:44%">Equivalente no Claudito</th><th style="width:28%">Veredicto</th></tr></thead>
+<section id="landscape"><div class="wrap">
+  <p class="kick">o cenário competitivo · três tribos</p>
+  <h2>Diretório de concorrentes — pontos fortes, limites e onde o claudito ganha</h2>
+  <p class="lede">Cada ferramenta pertence a uma tribo. O Claudito é a única ferramenta gratuita que combina <b>automação CLI + LLM local + saída de artigo completo em LaTeX/Word/PDF</b>. As cinco linhas onde os concorrentes ganham estão integradas na matriz acima (REFERÊNCIAS, LITERATURA, PRIVACIDADE E PLATAFORMA). <b>Grátis não é a funcionalidade. O pipeline é.</b></p>
+  <table class="cmp" id="landscapeTable">
+    <thead><tr><th style="width:16%">Ferramenta</th><th>Tribo</th><th>Custo</th><th>Ponto forte / onde ganha ao claudito</th><th class="clth">Onde o claudito ganha</th></tr></thead>
     <tbody>
-      <tr><td>Biblioteca de referências (guardar e organizar citações)</td><td>Biblioteca local em Git, em pastas normais</td><td class="p">◐ Sem base de dados gráfica — EndNote mais fácil</td></tr>
-      <tr><td>Anexar PDFs + anotações</td><td>Armazenamento local de PDFs + notas locais</td><td class="y">✓</td></tr>
-      <tr><td>Pesquisa em bases online (PubMed, WoS, catálogos)</td><td>Colheita em mais de 500 APIs (Crossref, OpenAlex, fontes abertas)</td><td class="y">✓</td></tr>
-      <tr><td>Importação (RIS / BibTeX / arrastar PDF) + deduplicação</td><td>Importação automática + deduplicação — o comando <code>o</code> adota PDFs soltos</td><td class="y">✓</td></tr>
-      <tr><td>Inserção de citações no Word (plugin do EndNote)</td><td>Ainda não construído — injeção direta em .docx é o próximo passo do roteiro</td><td class="n">— A lacuna</td></tr>
-      <tr><td>Formatação automática da bibliografia (7.000+ estilos)</td><td>19 estilos CSL incluídos + construção do manuscrito completo em LaTeX, Word e PDF</td><td class="y">✓ O artigo inteiro, não só a lista de referências</td></tr>
-      <tr><td>Sincronização em nuvem entre dispositivos</td><td>Versionamento Git + canal opcional de base de dados de equipa (local, sem telemetria)</td><td class="p">◐ Auditável, não na nuvem</td></tr>
-      <tr><td>Bibliotecas partilhadas / colaboração em equipa</td><td>Repositórios Git = pipelines partilháveis e reproduzíveis</td><td class="y">✓</td></tr>
-      <tr><td>Extração de metadados de PDFs</td><td>Triagem com LLM local + classificação com evidência literal face aos seus parágrafos</td><td class="y">✓ Lê o conteúdo, não só os metadados</td></tr>
-      <tr><td>Correspondência de revistas (sugestões de publicação)</td><td>Seletor local gratuito: quartis JCR + partições CAS, taxas DOAJ, as suas citações e rejeições</td><td class="y">✓ Sem subscrição (o matcher do EndNote é pago)</td></tr>
-      <tr><td>Aplicação móvel</td><td>Sem app móvel (o EndNote oferece uma app para iPad)</td><td class="n">—</td></tr>
-      <tr><td>Notas de rodapé / finais</td><td>Notas de rodapé em LaTeX</td><td class="y">✓</td></tr>
-      <tr><td>Companion web (EndNote Online)</td><td>Sem app web alojada (a demonstração do Writer corre no navegador)</td><td class="n">—</td></tr>
-      <tr><td>Licença paga / subscrição institucional</td><td>100% grátis, código proprietário</td><td class="y">✓</td></tr>
-      <tr><td>Funciona offline</td><td>Escrita, classificação e seletor de revistas totalmente offline (Ollama)</td><td class="y">✓</td></tr>
+      <tr><td>EndNote (Clarivate)</td><td>Gestor de referências</td><td>Licença paga</td><td>Plugin Word maduro, app iPad, 7.000+ estilos, matcher pago</td><td class="cltd">Grátis, offline, classificação por parágrafos em PDF completo + artigo inteiro</td></tr>
+      <tr><td>Zotero</td><td>Gestor de referências</td><td>Grátis</td><td>Captura no navegador, plugins, integração Word/Google Docs</td><td class="cltd">Lê e classifica PDFs completos face aos seus parágrafos; constrói o artigo</td></tr>
+      <tr><td>Mendeley</td><td>Gestor de referências</td><td>Freemium</td><td>Organizador de PDFs, plugin Word, IA da Elsevier</td><td class="cltd">Local-first, sem dependência da nuvem, escrita completa + seletor de revistas</td></tr>
+      <tr><td>Citavi</td><td>Gestor de referências</td><td>Pago</td><td>Organizador de conhecimento, plugin Word, anotação de PDFs</td><td class="cltd">CLI + Writer multiplataforma, IA local, pipelines git reproduzíveis</td></tr>
+      <tr><td>RefWorks</td><td>Gestor de referências</td><td>Institucional</td><td>Bibliotecas partilhadas na web</td><td class="cltd">Velocidade local, IA offline, construção moderna de manuscritos</td></tr>
+      <tr><td>Paperpile</td><td>Gestor de referências</td><td>Subscrição</td><td>Integração Google Docs, captura no navegador</td><td class="cltd">Grátis, offline, LaTeX + Word + PDF a partir de um texto mestre</td></tr>
+      <tr><td>JabRef</td><td>Gestor de referências</td><td>Grátis</td><td>Edição e limpeza pura de BibTeX</td><td class="cltd">Colheita, triagem, classificação, escrita e builds num só pipeline</td></tr>
+      <tr><td>NotebookLM (Google)</td><td>Leitor IA</td><td>Grátis (nuvem)</td><td>Carregamento instantâneo no navegador, sem instalação, Q&A com fontes</td><td class="cltd">Sem envio para a nuvem, pipeline CLI automatizável, privacidade local, saída LaTeX</td></tr>
+      <tr><td>SciSpace</td><td>Leitor IA</td><td>Freemium</td><td>Explicação de artigos no navegador</td><td class="cltd">Classificação offline gratuita por parágrafos em PDF completo, sem renda por artigo</td></tr>
+      <tr><td>Elicit · Consensus</td><td>Pesquisa / síntese IA</td><td>Freemium / pago</td><td>Tabelas rápidas de síntese entre artigos na nuvem</td><td class="cltd">Colheita + triagem + manuscrito local reproduzíveis</td></tr>
+      <tr><td>Rayyan</td><td>Triagem de revisão sistemática</td><td>Freemium / pago</td><td>Interface de dupla revisão cega + kappa de Cohen</td><td class="cltd">Triagem local gratuita ligada diretamente aos parágrafos e ao Writer</td></tr>
     </tbody>
   </table>
-  <p class="lede" id="endnoteScore" style="margin-top:12px"></p>
-
-  <p class="kick" style="margin-top:36px">o cenário competitivo</p>
-  <h2>Três tribos — e a quarta célula vazia</h2>
-  <p class="lede">Cada alternativa pertence a uma tribo. O Claudito é a única ferramenta gratuita que combina <b>automação CLI + LLM local + saída de artigo completo em LaTeX/Word/PDF</b>. <b>Grátis não é a funcionalidade. O pipeline é.</b></p>
-  <h3>Tribo A — Gestores de referências (a família do EndNote)</h3>
-  <table class="cmp">
-    <thead><tr><th>Aplicação</th><th>Produtor</th><th>Custo</th><th>vs Claudito</th></tr></thead>
-    <tbody>
-      <tr><td>Zotero</td><td>Comunidade de código aberto</td><td>Grátis</td><td>A que vale a pena estudar: captura no navegador + plugins. Continua a ser um gestor, não um leitor/formatador</td></tr>
-      <tr><td>Mendeley</td><td>Elsevier</td><td>Freemium</td><td>Organizador de PDFs + plugin para Word; agora a apostar na IA da Elsevier</td></tr>
-      <tr><td>Citavi</td><td>Suíça</td><td>Pago</td><td>Organizador de conhecimento, centrado no Windows</td></tr>
-      <tr><td>RefWorks</td><td>ProQuest</td><td>Institucional</td><td>Baseado na web, datado</td></tr>
-      <tr><td>Paperpile</td><td>Paperpile</td><td>Subscrição</td><td>Orientado para o Google Docs</td></tr>
-      <tr><td>JabRef</td><td>Comunidade de código aberto</td><td>Grátis</td><td>Purista do BibTeX</td></tr>
-    </tbody>
-  </table>
-  <h3>Tribo B — Assistentes de leitura com IA (concorrentes da triagem)</h3>
-  <table class="cmp">
-    <thead><tr><th>Aplicação</th><th>O que faz</th><th>vs Claudito</th></tr></thead>
-    <tbody>
-      <tr><td>NotebookLM (Google)</td><td>Carrega PDFs, a IA resume e responde</td><td>Só nuvem, fechado, sem automação, sem LaTeX</td></tr>
-      <tr><td>SciSpace</td><td>Leitura e explicação de artigos com IA</td><td>Freemium, nuvem</td></tr>
-      <tr><td>Elicit / Consensus</td><td>Pergunta → encontra e resume artigos</td><td>Nuvem, artigo a artigo, sem pipelines automatizáveis</td></tr>
-      <tr><td>Rayyan</td><td>Triagem para revisões sistemáticas</td><td>O mais próximo da ideia de triagem, mas só com interface gráfica e na nuvem</td></tr>
-    </tbody>
-  </table>
-  <div class="explainer" style="margin-top:16px"><b>Tribo C — o que mais ninguém faz:</b> automação CLI + LLM local + construção de artigos completos em LaTeX, Word e PDF numa única ferramenta gratuita. O que falta no Word é a injeção com um clique em .docx; até lá, o Writer já exporta .docx e .tex reais a partir do mesmo texto mestre.</div>
-  <div id="competitorAdvantages" style="margin-top:28px">
-    <p class="kick">lacunas honestas · o que os concorrentes têm e o claudito não tem</p>
-    <h2>Onde os concorrentes ganham ao claudito hoje</h2>
-    <p class="lede">Sem letras pequenas escondidas. Se outra ferramenta tem uma capacidade que o claudito não tem, está listada aqui e conta como lacuna — várias são itens do roteiro, não desculpas.</p>
-    <table class="cmp">
-      <thead><tr><th>Capacidade que os concorrentes têm</th><th>Quem tem</th><th>Claudito hoje</th></tr></thead>
-      <tbody>
-        <tr><td>Captura com um clique por extensão do navegador (guardar citação + PDF de qualquer página)</td><td>Zotero, Mendeley, Paperpile</td><td class="n">— Não construído; a colheita corre pela CLI/APIs</td></tr>
-        <tr><td>Painel Cite-While-You-Write no Word / LibreOffice / Google Docs</td><td>EndNote, Zotero, Mendeley, Citavi</td><td class="n">— Roteiro: injeção direta em .docx é o próximo passo; hoje o Writer exporta .docx/.tex</td></tr>
-        <tr><td>Realce visual de PDF e interface de anotações integrada</td><td>Zotero, Mendeley, Citavi</td><td class="n">— Não construído; o claudito guarda PDFs locais + notas em texto</td></tr>
-        <tr><td>Uso sem instalação a partir de qualquer navegador em qualquer computador</td><td>Overleaf, NotebookLM, SciSpace, Rayyan</td><td class="n">— Exige instalação local (é o que mantém os dados na sua máquina)</td></tr>
-        <tr><td>Interface de revisão sistemática cega com dois revisores + kappa de Cohen</td><td>Rayyan</td><td class="n">— Não construído; o protocolo de validação existe, a interface de dupla revisão não</td></tr>
-      </tbody>
-    </table>
-  </div>
 </div></section>
-<script>
-(function(){
-  var rows = document.querySelectorAll("#endnoteTable tbody tr"), y = 0, p = 0, n = 0;
-  rows.forEach(function(r){ var c = r.cells[2].className; if (c === "y") y++; else if (c === "p") p++; else n++; });
-  document.getElementById("endnoteScore").innerHTML = "Pontuação: <b>" + y + " ✓ · " + p + " ◐ · " + n + " —</b> em " + rows.length + " funcionalidades do EndNote. Duas das três lacunas (injeção no Word, móvel) são construíveis e estão no roteiro.";
-})();
-</script>
 
 <footer><div class="wrap">claudito — 100% grátis · código proprietário · fontes: JCR 2025 · CAS 2025-03 (edição final) · SCImago 2025 · DOAJ, verificado em 2026-12-08 · <a href="ethics-pt.html">o Manifesto</a> · <a href="index-pt.html">início</a></div></footer>
 
@@ -163,7 +109,7 @@ var CHAPTERS = [
   ["Listas de aviso de periódicos + Clarivate On-Hold", "p", "", "", "", "", "y grátis"],
   ["Velocidade de revisão / aceitação", "c comunidade", "", "", "p", "", "y autoalimentado"],
   ["Taxas APC reais por periódico", "p só sinalização", "", "", "", "", "y verificado no DOAJ"],
-  ["Recomendação que lê o seu artigo completo", "c título/resumo", "", "", "c nuvem", "p", "y online ou offline — adequação, as suas citações, as suas rejeições"],
+  ["Recomendação que lê o seu artigo completo", "c título/resumo", "", "c EndNote pago", "c nuvem", "p", "y online ou offline — adequação, as suas citações, as suas rejeições"],
   ["Perspetiva das suas citações", "", "", "", "", "", "y"],
   ["Lista negra de rejeição por artigo", "", "", "", "", "", "y"],
   ["Correspondência de âmbito com provas", "", "", "", "p opaco", "", "y citação literal"],
@@ -194,12 +140,16 @@ var CHAPTERS = [
   ["Análise de novidade / lacunas de investigação", "", "", "", "p", "", "p planeado"],
   ["Pesquisa de financiamento / bolsas", "c", "", "", "p", "", "p via colheita"],
   ["Descoberta de conferências", "c", "", "", "p", "", "n não construído"],
+  ["Interface de revisão sistemática cega com dois revisores + kappa", "", "", "", "y Rayyan", "", "n apenas protocolo de validação"],
  ]],
  ["REFERÊNCIAS", "A bibliografia, domada.", [
   ["Gestor de referências com etiquetagem por tema", "", "", "c", "", "", "y árvore de temas + BibTeX"],
-  ["BibTeX → Word com estilos de citação de periódicos", "", "", "c parcial", "p", "", "y modelos CSL"],
+  ["BibTeX → Word com estilos de citação de periódicos", "", "", "c 7.000+ estilos", "p", "", "y 19 CSL + artigo completo LaTeX/Word/PDF"],
   ["Auditorias de referências (DOIs quebrados, discrepâncias)", "", "", "", "", "", "y"],
   ["Biblioteca pessoal de referências integrada", "", "", "c", "", "", "y"],
+  ["Captura com um clique por extensão do navegador (página web → citação + PDF)", "", "", "y Zotero / Mendeley / Paperpile", "", "", "n não construído — colheita por CLI/API"],
+  ["Plugin Cite-While-You-Write no Word / Google Docs", "", "", "y EndNote / Zotero / Mendeley / Citavi", "", "", "n roteiro — exporta .docx/.tex hoje"],
+  ["Realce visual de PDF e interface de anotações integrada", "", "", "y Zotero / Mendeley / Citavi", "", "", "n PDFs locais + notas em texto apenas"],
  ]],
  ["EQUIPAS", "O GRANDE DIFERENCIAL ONLINE — trabalho de equipa assíncrono sobre uma árvore git: atualizações gravadas e enviadas como no GitHub, não conversa em tempo real.", [
   ["Versionamento em árvore git (cada gravação é um commit)", "", "", "", "", "", "y"],
@@ -221,7 +171,8 @@ var CHAPTERS = [
   ["Grátis no uso", "ferramentas grátis / serviços pagos", "", "", "freemium", "pago", "y"],
   ["Sem anúncios / sem classificações patrocinadas", "p", "", "", "p", "p", "y §2"],
   ["Chaves API pessoais, nunca transmitidas", "", "", "", "guardadas no servidor", "", "y §8"],
-  ["Funciona num avião (sem rede alguma)", "", "", "", "", "", "y"],
+  ["Funciona num avião (sem rede alguma)", "", "", "y desktop", "", "", "y"],
+  ["Uso sem instalação a partir de qualquer navegador", "c", "y", "c EndNote Online", "y", "", "n instalação local mantém os dados na sua máquina"],
   ["Sem conta, sem email, sem registo", "c precisa de conta", "c precisa de conta", "", "", "c", "y"],
  ]]
 ];
@@ -241,6 +192,7 @@ CHAPTERS.forEach(function(ch){
 });
 document.getElementById("cmpBody").innerHTML = html;
 /* every count computed from the rows above — the sentence can never drift from the table */
+document.getElementById("capTotalTop").textContent = total;
 document.getElementById("cmpCount").innerHTML = "Contagem: <b>" + total + " funcionalidades em " + CHAPTERS.length + " capítulos</b> — o claudito cobre totalmente <b>" + cl + "</b>, " + clp + " parciais no roteiro, " + cln + " não construídas, admitido com clareza. Nenhuma outra coluna se aproxima; cada número do claudito indica a sua fonte e edição.";
 </script>
 
